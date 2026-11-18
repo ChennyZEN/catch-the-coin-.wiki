@@ -1,0 +1,20 @@
+# Changelog
+
+## v1.3.0
+- Power-ups: shield, magnet and slow-mo
+- Rare golden coin (worth 5) and a combo multiplier up to x5
+- Zig-zag and fast bats with a warning mark
+- Stages every 25 coins with themed backgrounds and warning waves
+- Music speeds up slightly with each stage
+
+## v1.2.0
+- Particles, "+1" popups, screen shake and flash on death
+- Smaller hitboxes and a "safe lane" rule for bat spawns
+- Music/SFX volume sliders, mute key and saved settings
+- 3-2-1 countdown, fullscreen key and light animations
+
+## v1.1.0
+- Rebalanced difficulty and English interface
+
+## v1.0.0
+- First public release
