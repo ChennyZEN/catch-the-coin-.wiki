@@ -1,0 +1,34 @@
+# How to Play
+
+## Controls
+| Input | Action |
+|---|---|
+| Arrow keys / A, D | Move |
+| Mouse / touch | The character follows the pointer |
+| P or Esc | Pause |
+| M | Mute |
+| F | Fullscreen |
+| Space / Enter | Start or restart |
+
+## Items
+| Item | Effect |
+|---|---|
+| Coin | +1 point (times the combo) |
+| Golden coin | +5 points (times the combo) |
+| Bat | Ends the run, unless you have a shield |
+| Zig-zag bat | Moves left and right while falling |
+| Fast bat | Falls faster; a red warning mark shows where it will enter |
+| Shield | Absorbs one bat hit |
+| Magnet | Pulls coins toward you for 6 seconds |
+| Slow-mo | Slows falling objects for 5 seconds |
+
+## Combo
+Catch coins in a row to raise the multiplier: x2 at 5 coins, x3 at 10, x4 at 15 and x5 at 20. Missing a coin or getting hit resets it.
+
+## Stages
+Every 25 coins you reach a new stage. The background changes (cave, night, storm), the music speeds up slightly, and a warning wave of bats arrives. A glowing lane shows the safe way through.
+
+## Tips
+- Difficulty follows the number of coins you catch.
+- Stay near the middle to reach any lane quickly.
+- Save the shield for the warning waves.
