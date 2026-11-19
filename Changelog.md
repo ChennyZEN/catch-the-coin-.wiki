@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.0
+- Game modes: Classic, Daily Challenge, Time Attack and Zen 
+- Statistics and 10 achievements, saved in your browser
+- New How to Play, Stats and Settings screens
+- English and Italian interface
+
 ## v1.3.0
 - Power-ups: shield, magnet and slow-mo
 - Rare golden coin (worth 5) and a combo multiplier up to x5
