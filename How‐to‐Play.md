@@ -9,6 +9,11 @@
 | M | Mute |
 | F | Fullscreen |
 | Space / Enter | Start or restart |
+## More controls
+| Input | Action |
+|---|---|
+| 1-4 (in the menu) | Choose a game mode |
+| Esc (in Stats, Settings, How to Play) | Back to the menu |
 
 ## Items
 | Item | Effect |
