@@ -27,6 +27,8 @@ P pause · M mute · F fullscreen · 1-4 choose a game mode · Esc back (in Stat
 | Shield | Absorbs one bat hit |
 | Magnet | Pulls coins toward you for 6 seconds |
 | Slow-mo | Slows falling objects for 5 seconds |
+## Skins
+Your total coins unlock new looks in **Customize**: Green at 500 coins and Pink at 1000.
 
 ## Combo
 Catch coins in a row to raise the multiplier: x2 at 5 coins, x3 at 10, x4 at 15 and x5 at 20. Missing a coin or getting hit resets it.
