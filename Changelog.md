@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.0
+- Character skins with a Customize screen (Green at 500 total coins, Pink at 1000)
+- New achievement: Wardrobe (11 in total)
+- Skins unlocked shown in Stats and announced in-game
+- Main menu artwork back to a single spinning coin
+
 ## v1.4.1
 - Cleaner main menu: on-screen controls and credits moved to How to Play and Settings
 - New menu artwork showing coins, bats and power-ups
