@@ -14,7 +14,8 @@
 |---|---|
 | 1-4 (in the menu) | Choose a game mode |
 | Esc (in Stats, Settings, How to Play) | Back to the menu |
-
+## Keys
+P pause · M mute · F fullscreen · 1-4 choose a game mode · Esc back (in Stats, Settings and How to Play).
 ## Items
 | Item | Effect |
 |---|---|
