@@ -11,3 +11,4 @@ A small browser arcade game by ChennyZEN: collect coins, dodge the bats, and sur
 - [Game Modes](Game-Modes)
 - [Changelog](Changelog)
 - [Release Process](Release-Process)
+- [Skins](Skins)
