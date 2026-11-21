@@ -24,3 +24,4 @@ Your stats and achievements are saved in your browser (local storage). The Setti
 | Close call | Block a bat with a shield |
 | Daily player | Finish a Daily run |
 | Speed runner | Score 40 points in Time Attack |
+| Wardrobe | Unlock every skin |
