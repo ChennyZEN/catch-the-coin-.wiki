@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.6.0
+- Installable app (PWA) with offline play, on the GitHub Pages version
+- Smoother controls (soft acceleration) and adaptive quality
+- New animations for the player, coins, golden coin, bats, power-ups and menus
+- "Install app" button in Settings
+
 ## v1.5.0
 - Character skins with a Customize screen (Green at 500 total coins, Pink at 1000)
 - New achievement: Wardrobe (11 in total)
