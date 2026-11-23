@@ -1,5 +1,11 @@
 # Install as an App
 
+## Windows app (.exe)
+Download the portable **.exe** from the [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) page or from itch.io, then double-click it. No installation needed.
+
+> The app is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info** and then **Run anyway**.
+
+Your progress is saved separately from the browser version.
 Catch the Coin can be installed like an app and works offline once it has been loaded. Use this address:
 
 **https://chennyzen.github.io/catch-the-coin-/**
