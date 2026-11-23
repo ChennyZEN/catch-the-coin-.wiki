@@ -1,2 +1,2 @@
-- Windows version (.exe) in v1.6.1
+- - Steam page (in preparation)
 - More skins, bats and power-ups based on feedback
