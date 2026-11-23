@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.6.1
+- Windows version (.exe): a portable app, no installation needed                 
+
 ## v1.6.0
 - Installable app (PWA) with offline play, on the GitHub Pages version
 - Smoother controls (soft acceleration) and adaptive quality
