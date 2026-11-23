@@ -1,6 +1,14 @@
 # Catch the Coin
-
 A small browser arcade game by ChennyZEN: collect coins, dodge the bats, and survive as long as you can. Choose between four game modes!
+
+Install-as-an-App
+## Windows app (.exe)
+Download the portable **.exe** from the [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) page or from itch.io, then double-click it. No installation needed.
+
+> The app is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info** and then **Run anyway**.
+
+Your progress is saved separately from the browser version.
+
 
 - **Play it:** https://chennyzen.itch.io/catch-the-coin
 - **Latest version:** v1.6.1
