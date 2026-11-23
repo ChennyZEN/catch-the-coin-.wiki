@@ -3,7 +3,7 @@
 A small browser arcade game by ChennyZEN: collect coins, dodge the bats, and survive as long as you can. Choose between four game modes!
 
 - **Play it:** https://chennyzen.itch.io/catch-the-coin
-- **Latest version:** v1.6.0
+- **Latest version:** v1.6.1
 - **License:** MIT (code). Graphics and music are third-party CC0 assets.
 
 ## Pages
