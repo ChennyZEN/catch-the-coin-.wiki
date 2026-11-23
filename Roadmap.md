@@ -1,2 +1,2 @@
-- - Steam page (in preparation)
+- Steam page (in preparation)
 - More skins, bats and power-ups based on feedback
