@@ -25,3 +25,7 @@ Your stats and achievements are saved in your browser (local storage). The Setti
 | Daily player | Finish a Daily run |
 | Speed runner | Score 40 points in Time Attack |
 | Wardrobe | Unlock every skin |
+| Daredevil | Get 25 near-misses in total |
+| Razor's edge | Get 10 near-misses in one run |
+| Feeling the heat | Trigger Fever for the first time |
+| Fever master | Trigger Fever 10 times in total |
