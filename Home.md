@@ -4,7 +4,7 @@ A small browser arcade game by ChennyZEN: collect coins, dodge the bats, and sur
 
 
 - **Play it:** https://chennyzen.itch.io/catch-the-coin
-- **Latest version:** v1.6.1
+- **Latest version:** v1.7.0
 - **License:** MIT (code). Graphics and music are third-party CC0 assets.
 
 ## Pages
@@ -15,3 +15,4 @@ A small browser arcade game by ChennyZEN: collect coins, dodge the bats, and sur
 - [Skins](Skins)
 - [Install as an App](Install-as-an-App)
 - [Roadmap](Roadmap)
+- [Game Mechanics](Game-Mechanics)
