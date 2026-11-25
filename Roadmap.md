@@ -1,2 +1,3 @@
+- Player levels, daily missions and a cleaner HUD
 - Steam page (in preparation)
 - More skins, bats and power-ups based on feedback
