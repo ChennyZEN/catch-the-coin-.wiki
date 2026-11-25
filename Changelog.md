@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.7.0
+- Near-miss bonus and Fever
+- Biome rules: Night limits vision, Storm brings wind
+- Six hand-designed wave patterns with a safe path and a coin trail
+- New difficulty curve and a stage every 20 coins
+- Hit-stop and a shattering death
+- 4 new achievements (15 in total) and new stats
+- Saves with a version number and automatic backup
+
 ## v1.6.1
 - Windows version (.exe): a portable app, no installation needed                 
 
