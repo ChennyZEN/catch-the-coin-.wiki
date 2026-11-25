@@ -9,13 +9,16 @@
 | M | Mute |
 | F | Fullscreen |
 | Space / Enter | Start or restart |
+
 ## More controls
 | Input | Action |
 |---|---|
 | 1-4 (in the menu) | Choose a game mode |
 | Esc (in Stats, Settings, How to Play) | Back to the menu |
+
 ## Keys
 P pause · M mute · F fullscreen · 1-4 choose a game mode · Esc back (in Stats, Settings and How to Play).
+
 ## Items
 | Item | Effect |
 |---|---|
@@ -27,6 +30,10 @@ P pause · M mute · F fullscreen · 1-4 choose a game mode · Esc back (in Stat
 | Shield | Absorbs one bat hit |
 | Magnet | Pulls coins toward you for 6 seconds |
 | Slow-mo | Slows falling objects for 5 seconds |
+
+## Near-misses and Fever
+Pass close to a bat for bonus points. Coins, golden coins and near-misses fill the Fever bar at the top. See [Game Mechanics](Game-Mechanics) for details.
+
 ## Skins
 Your total coins unlock new looks in **Customize**: Green at 500 coins and Pink at 1000.
 
