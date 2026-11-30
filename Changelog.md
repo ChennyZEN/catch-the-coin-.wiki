@@ -1,5 +1,14 @@
 # Changelog
 
+v1.7.2 - Welcome aboard (30 November 2026)
+Welcome tour on first launch, plus short tips the first time you meet something new
+Codex: 21 cards that unlock as you play
+New icon HUD: power-ups, Fever and combo show a circular timer
+Graphics & Accessibility settings: quality, screen shake, colorblind mode, high contrast, sensitivity, vibration
+Export and import your progress (file or code) between the Itch.io, web app and Windows versions
+2 new achievements (27 in total)
+"Reset data" moved to Settings > Saves =====
+
 ## v1.7.0
 - Near-miss bonus and Fever
 - Biome rules: Night limits vision, Storm brings wind
