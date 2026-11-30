@@ -43,6 +43,12 @@ Catch coins in a row to raise the multiplier: x2 at 5 coins, x3 at 10, x4 at 15 
 ## Stages
 Every 25 coins you reach a new stage. The background changes (cave, night, storm), the music speeds up slightly, and a warning wave of bats arrives. A glowing lane shows the safe way through.
 
+New players
+The first time you open the game, a short welcome tour explains the basics. You can replay it from How to Play > WELCOME TOUR.
+
+HUD icons
+Active power-ups, Fever and your combo appear as round icons in the top-left corner. The ring around each icon empties as its time runs out; for the combo, it fills up towards the next multiplier.
+
 ## Tips
 - Difficulty follows the number of coins you catch.
 - Stay near the middle to reach any lane quickly.
