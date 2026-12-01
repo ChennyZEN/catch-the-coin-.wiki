@@ -1,55 +1,41 @@
-# How to Play
+How to Play
+Move your character left and right at the bottom of the screen. Catch the coins, dodge the bats. In Classic you have one life: one bat ends the run, and the more coins you catch, the faster everything gets.
 
-## Controls
-| Input | Action |
-|---|---|
-| Arrow keys / A, D | Move |
-| Mouse / touch | The character follows the pointer |
-| P or Esc | Pause |
-| M | Mute |
-| F | Fullscreen |
-| Space / Enter | Start or restart |
-
-## More controls
-| Input | Action |
-|---|---|
-| 1-4 (in the menu) | Choose a game mode |
-| Esc (in Stats, Settings, How to Play) | Back to the menu |
-
-## Keys
-P pause · M mute · F fullscreen · 1-4 choose a game mode · Esc back (in Stats, Settings and How to Play).
-
-## Items
-| Item | Effect |
-|---|---|
-| Coin | +1 point (times the combo) |
-| Golden coin | +5 points (times the combo) |
-| Bat | Ends the run, unless you have a shield |
-| Zig-zag bat | Moves left and right while falling |
-| Fast bat | Falls faster; a red warning mark shows where it will enter |
-| Shield | Absorbs one bat hit |
-| Magnet | Pulls coins toward you for 6 seconds |
-| Slow-mo | Slows falling objects for 5 seconds |
-
-## Near-misses and Fever
-Pass close to a bat for bonus points. Coins, golden coins and near-misses fill the Fever bar at the top. See [Game Mechanics](Game-Mechanics) for details.
-
-## Skins
-Your total coins unlock new looks in **Customize**: Green at 500 coins and Pink at 1000.
-
-## Combo
-Catch coins in a row to raise the multiplier: x2 at 5 coins, x3 at 10, x4 at 15 and x5 at 20. Missing a coin or getting hit resets it.
-
-## Stages
-Every 25 coins you reach a new stage. The background changes (cave, night, storm), the music speeds up slightly, and a warning wave of bats arrives. A glowing lane shows the safe way through.
+Controls
+Action	Keyboard	Mouse / touch
+Move	Arrow keys or A / D	Move the mouse or drag your finger
+Start / restart	Space or Enter	START button
+Pause	P or Esc	Pause button (top right)
+Mute	M	Settings
+Choose a mode	1-4 in the menu	Mode buttons
+Full screen	F	Full screen button (top right)
+Back	Esc	BACK button
+What falls from the sky
+Object	Effect
+Coin	+1 point, multiplied by your combo
+Golden coin	+5 points
+Bat	Ends the run (in Time Attack it costs 5 seconds)
+Zig-zag bat	Weaves left and right as it falls
+Fast bat	Falls much faster; a red "!" mark warns you before it drops
+Shield	Absorbs one bat
+Magnet	Pulls coins towards you for 6 seconds
+Slow-mo	Slows everything down for 5 seconds
+Tips
+Follow the coin trail during waves: every wave has a guaranteed safe path, and the coins show it.
+Watch the ground: when a bat is less than a second away, a glowing mark on the ground shows where it will land. The colour matches the bat.
+Near-misses pay: passing close to a bat without touching it gives bonus points and fills the Fever bar.
+Every death can be avoided: the balance robot checks this before every release (see [[Balance reports]]).
+Full screen
+PC: press F, or the full screen button in the top-right corner (menu, pause and Game Over).
+Phones and tablets: the game goes full screen when you press START. You can turn this off in [[Settings]] ("Auto full screen").
+Windows app: opens in full screen; press F to switch to a window.
+iPhone: Safari does not allow full screen for web pages. Use Share > Add to Home Screen (see [[Install as an App]]).
+The playing field keeps the same 3:4 shape on every screen, so nobody gets an advantage from a wider display. Around it, the scenery of the current stage continues in darker colours.
 
 New players
-The first time you open the game, a short welcome tour explains the basics. You can replay it from How to Play > WELCOME TOUR.
+The first time you open the game, a short welcome tour explains the basics. You can replay it from How to Play > WELCOME TOUR. During a run, a short tip appears the first time you meet something new.
 
-HUD icons
-Active power-ups, Fever and your combo appear as round icons in the top-left corner. The ring around each icon empties as its time runs out; for the combo, it fills up towards the next multiplier.
-
-## Tips
-- Difficulty follows the number of coins you catch.
-- Stay near the middle to reach any lane quickly.
-- Save the shield for the warning waves.
+HUD
+Top left: score, and round icons for active power-ups, Fever and your combo. The ring around each icon empties as its time runs out; for the combo it fills up towards the next multiplier.
+Top right: speed and the pause button.
+The Fever bar fills up at the top of the screen.
