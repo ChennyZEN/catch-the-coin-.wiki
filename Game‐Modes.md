@@ -1,31 +1,25 @@
-# Game Modes
+Game Modes
+Choose the mode in the main menu (or press 1-4). Each mode keeps its own record.
 
-| Mode | Rules | Record |
-|---|---|---|
-| **Classic** | One life. Everything gets faster as you catch coins. | Best score |
-| **Daily** | Same sequence of objects for everyone on the same day (based on your local date). One life. | Best score of the day |
-| **Time Attack** | 60 seconds. Every bat costs 5 seconds (then 1 second of invulnerability). A shield blocks a bat. | Best score |
-| **Zen** | 90 seconds. No bats, more golden coins, coin showers instead of warning waves. Difficulty rises more slowly. | Best score |
+Mode	Rules
+Classic	One life. Everything gets faster as you catch coins.
+Daily	Like Classic, but with the same run for everyone on the same day.
+Time Attack	60 seconds. Each bat costs 5 seconds instead of ending the run.
+Zen	90 relaxed seconds. No bats, just coins.
+Classic
+The main mode. One bat ends the run. Every 20 coins a new stage begins, with a warning wave and a new zone. A beginner's run usually lasts about a minute; good players can go on for many minutes.
 
-Press **1-4** in the menu to pick a mode.
-
-## Stats and achievements
-Your stats and achievements are saved in your browser (local storage). The Settings screen has a **Reset data** button.
-
-| Achievement | How to unlock |
-|---|---|
-| First coin | Catch your first coin |
-| Collector | Catch 100 coins in total |
-| Treasure hunter | Catch 500 coins in total |
-| Combo starter | Reach a streak of 10 coins |
-| Max combo | Reach the x5 combo (20 in a row) |
-| Gold rush | Catch 3 golden coins in one run |
-| Deep dive | Reach stage 3 |
-| Close call | Block a bat with a shield |
-| Daily player | Finish a Daily run |
-| Speed runner | Score 40 points in Time Attack |
-| Wardrobe | Unlock every skin |
-| Daredevil | Get 25 near-misses in total |
-| Razor's edge | Get 10 near-misses in one run |
-| Feeling the heat | Trigger Fever for the first time |
-| Fever master | Trigger Fever 10 times in total |
+Daily Challenge
+The objects, waves and power-ups come from a seed based on the date, so everyone plays the same run that day.
+Biome effects (Night and Storm) are always on.
+Graphics and accessibility options never change the run.
+Since v1.8.0 the run is also the same on every screen (30, 60 or 144 Hz).
+Time Attack
+You have 60 seconds.
+A bat takes away 5 seconds, then you are invulnerable for 1 second.
+Each near-miss gives you half a second back (up to 99 seconds on the clock).
+Zen
+90 seconds, no bats.
+More golden coins, and the game speeds up at half the rate.
+Coins give half the XP of the other modes.
+Biome effects are always off.
