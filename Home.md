@@ -25,6 +25,7 @@ Pages
 [[Changelog]]
 [[Roadmap]]
 [[Release Process|Release-Process]]
+[[Balance reports]]
 Feedback
 Suggestions and bug reports are welcome in the comments on Itch.io or in GitHub issues.
 
