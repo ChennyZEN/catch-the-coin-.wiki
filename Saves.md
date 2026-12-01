@@ -20,3 +20,6 @@ The game refuses files that are not Catch the Coin saves, saves from a newer ver
 
 Reset data
 RESET DATA (press twice to confirm) deletes your progress in this version. Your settings are kept.
+
+Updates
+Updating the game never deletes your progress. When the save format changes, the game makes an automatic backup first.
