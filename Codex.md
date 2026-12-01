@@ -12,4 +12,4 @@ The first time a card unlocks during a run, a short tip appears at the top of th
 
 Two achievements are linked to the Codex: Explorer (half of the cards) and Encyclopedia (all 21).
 
-If you played before v1.7.2, the cards you have certainly seen are unlocked automatically. The waves unlock the next time you face them.
+Since v1.8.0 Snake and Pincer appear from stage 4 and Checker from stage 6, so those cards take a little longer to unlock.
