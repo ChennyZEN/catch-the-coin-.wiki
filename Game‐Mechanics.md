@@ -1,52 +1,60 @@
-# Game Mechanics
+Game Mechanics
+Speed and stages
+Every coin you catch makes the objects fall a little faster and your character move a little faster (up to a limit).
+Every 20 coins a new stage begins: a banner shows its number, and a warning wave starts.
+The game gets busier too: objects arrive more often, and more of them are bats. After stage 5 the pressure keeps rising, but more slowly.
+In the first five stages the bats' hitbox is a little smaller, so near misses by a few pixels are forgiven while you learn.
+Bats
+Bat	From stage	Behaviour
+Bat	1	Falls straight down
+Zig-zag bat	2	Weaves left and right
+Fast bat	3	Falls 1.6 times faster. A red "!" mark appears first; when the game is very fast, the warning lasts longer
+New bats never close every gap at once: there is always a safe lane.
 
-## Near-miss
-Pass within a few pixels of a bat without touching it: **+2 points** (+3, +4, +5 if you chain them within 2 seconds), a "CLOSE!" pop and a sound. Each bat counts once.
-- Fills 10% of the Fever bar
-- In Time Attack: **+0.5 seconds** each (up to 99)
-- Not available in Zen (no bats)
+Waves
+At the start of each stage (from stage 2), "WARNING: WAVE" and the wave's name appear, then a hand-designed pattern of bats falls in rows. Every wave has a guaranteed safe path, shown by a trail of coins. After a wave, you get a short break without bats.
 
-## Fever
-Fill the bar at the top of the screen:
+Wave	From stage
+Wall	2
+Stairs	2
+Arrow	2
+Snake	4
+Pincer	4
+Checker	6
+The rows get closer together in later stages.
 
-| Action | Bar |
-|---|---|
-| Coin | +5% |
-| Golden coin | +20% |
-| Near-miss | +10% |
-| Missed coin | -8% |
+Combo
+Catch coins without missing one:
 
-When full, Fever lasts **7 seconds**: double points (on top of your combo), a stronger magnet, 2.5x more golden coins. The price: items arrive faster and bats are a bit more likely.
+5 in a row: x2
+then up to x5 at 20 in a row
+Missing a coin resets the combo.
 
-## Biomes
-Biomes change every stage (every 20 coins): Cave, Night, Storm, then they repeat.
+Near-miss
+Pass close to a bat (within a few pixels) without touching it: +2 points, more if you chain near-misses quickly. Near-misses fill the Fever bar, and in Time Attack they give back half a second.
 
-| Biome | Rule |
-|---|---|
-| Cave | No special rule |
-| Night | Your view shrinks, but everything glows so you can still see it. A bit more light during Fever. |
-| Storm | Wind gusts push your character sideways. A warning (arrows and a sound) comes 1 second before. |
+Fever
+Coins, golden coins and near-misses fill the Fever bar at the top of the screen. When it is full, Fever starts for 7 seconds: double points, a stronger magnet and more objects. Missing coins drains the bar a little.
 
-Biome rules are off in Zen. You can turn them off in Settings (always on in Daily).
+Power-ups
+They appear after your first 5 coins.
 
-## Waves
-Every new stage starts with a named warning wave. Each has a safe path, shown by a trail of coins (the last coin is golden).
+Shield: absorbs the next bat.
+Magnet: pulls nearby coins towards you for 6 seconds.
+Slow-mo: everything falls more slowly for 5 seconds.
+Zones (biomes)
+The zone changes with each stage and cycles every three stages.
 
-| Wave | Description | First seen |
-|---|---|---|
-| Wall | One row with a single gap | Stage 2 |
-| Stairs | A corridor that shifts one column per row | Stage 2 |
-| Arrowhead | A "V" of bats: outside is safe, the inside hides a coin treasure | Stage 2 |
-| Snake | A pair of bats that weaves from side to side | Stage 3 |
-| Pincer | Two walls closing toward one side | Stage 4 |
-| Checkerboard | Alternating rows: zig-zag to survive | Stage 5 |
+Zone	Stages	Rule
+Cave	1, 4, 7...	No special rule
+Night	2, 5, 8...	You only see clearly around your character; objects glow in the dark
+Storm	3, 6, 9...	Wind gusts push your character; arrows warn you a second before each gust
+Biome effects can be turned off in [[Settings]] (always on in the Daily, always off in Zen).
 
-After a wave you get a short breather without random bats.
-
-## Difficulty
-- A gentler start: few bats at first, then the pressure rises
-- Items arrive a bit faster over time
-- Falling speed grows more slowly after 60 coins
-
-## Testing tips
-Add `?test` to the game address for short stages and quick Fever and wind. Add `&pattern=stairs` (or `wall`, `arrow`, `snake`, `pincer`, `checker`) to force a wave pattern. `?debug` shows hitboxes and extra data.
+Level, XP and missions
+Every finished run gives XP: 1 per coin, +2 per golden coin, 5 per stage reached, 1 every 2 near-misses (Zen coins give half).
+Level 1 to 2 needs 50 XP; each next level needs 25 XP more. The maximum level is 50.
+Every day you get 3 missions (easy, medium, hard) worth 30, 50 and 80 XP. Completing missions on consecutive days builds a streak.
+The Progress screen shows your level, missions, history of the last 20 games and averages.
+Achievements
+27 achievements, from your first coin to level 25 and the full Codex. You can see them in Stats.
