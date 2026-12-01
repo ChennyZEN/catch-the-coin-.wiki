@@ -1,16 +1,12 @@
-# Skins
+Skins
+Skins change your character's look. They never change the rules.
 
-Open **Customize** from the main menu to choose your character. Your choice is saved in your browser.
+Skin	How to unlock
+Classic	Available from the start
+Green	Catch 500 coins in total
+Pink	Catch 1000 coins in total
+Coins from every mode count towards the total. Open Customize in the main menu to see your progress and choose a skin; a message appears in game when you unlock one.
 
-| Skin | How to unlock |
-|---|---|
-| Classic | Always available |
-| Green | 500 total coins |
-| Pink | 1000 total coins |
+Unlocking every skin gives the Wardrobe achievement.
 
-**Total coins** are all the coins you have caught across every run (you can see them in Stats). Golden coins count as one coin.
-
-- You get a notice in-game when you unlock a skin, and a recap at the end of the run.
-- The **Wardrobe** achievement is unlocked when you have every skin.
-- "Reset data" in Settings clears your coins, so your skin goes back to Classic.
-- Tip for testing: add `?unlockall` to the game address to preview every skin.
+More skins are planned (see [[Roadmap]]).
