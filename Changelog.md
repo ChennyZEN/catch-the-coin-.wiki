@@ -1,5 +1,14 @@
 # Changelog
 
+v1.8.0 - Foundations (1 December 2026)
+Full screen on PC, phones and the Windows app (F key, full screen button, automatic on START on touch devices)
+The playing field fills the screen, with sharper graphics; the stage scenery continues around it
+Ground marks show where a bat is about to land (Visual aids setting)
+Stage and wave titles higher and smaller; FEVER! shorter
+Balance tuned with the balance bot: slower start, smaller bat hitbox in stages 1-5, Snake and Checker one stage later, longer warning for fast bats late in the run, more items late in the run
+Fixed 240 Hz game logic: the Daily Challenge is the same on every screen
+Safe areas for phones with a notch; How to Play explains full screen on iPhone
+
 v1.7.2 - Welcome aboard (30 November 2026)
 Welcome tour on first launch, plus short tips the first time you meet something new
 Codex: 21 cards that unlock as you play
