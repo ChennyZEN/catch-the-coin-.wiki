@@ -1,25 +1,21 @@
-# Install as an App
+Install as an App
+The web version on GitHub Pages can be installed as an app. It then opens in its own window (full screen on Android), works offline and updates itself.
 
-## Windows app (.exe)
-Download the portable **.exe** from the [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) page or from itch.io, then double-click it. No installation needed.
+Link: https://chennyzen.github.io/catch-the-coin-/
 
-> The app is not code-signed, so Windows SmartScreen may show "Windows protected your PC". Click **More info** and then **Run anyway**.
+PC (Chrome or Edge)
+Open the link, then press Install app in Settings, or the install icon in the address bar.
 
-Your progress is saved separately from the browser version.
-Catch the Coin can be installed like an app and works offline once it has been loaded. Use this address:
+Android (Chrome)
+Open the link, then press Install app in Settings, or menu (⋮) > Install app / Add to Home screen. The installed app opens in full screen.
 
-**https://chennyzen.github.io/catch-the-coin-/**
+iPhone and iPad (Safari)
+Open the link, tap Share, then Add to Home Screen. This is also the only way to play without the browser bar on iPhone, because Safari does not allow full screen for web pages.
 
-> The itch.io page shows the game inside a frame, which doesn't allow installing. That's why the installable version lives on the link above.
+Windows app
+If you prefer a classic program, download the portable .exe from Releases or from Itch.io. No installation needed: double-click to play. It opens in full screen; press F to switch to a window.
 
-| Device | How to install |
-|---|---|
-| Windows / Mac / Linux (Chrome, Edge) | Click the install icon in the address bar, or the **Install app** button in the game's Settings |
-| Android (Chrome) | Menu > **Install app** (or the Install app button in Settings) |
-| iPhone / iPad (Safari) | Share button > **Add to Home Screen** |
+Updates
+The installed app checks for a new version when you open it and updates itself. The Windows app is updated by downloading the new .exe.
 
-## Notes
-- Your progress (records, stats, skins) is saved separately on itch.io and on this version.
-- The first launch needs an internet connection. After that, the game works offline.
-- New versions are downloaded in the background and used the next time you open the game.
-- To remove the saved files, uninstall the app or clear the site data in your browser.
+Each version (Itch.io, web app, Windows app) keeps its own progress: use [[Saves]] to move it.
