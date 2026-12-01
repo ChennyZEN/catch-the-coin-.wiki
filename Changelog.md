@@ -1,6 +1,6 @@
 # Changelog
 
-v1.8.0 - Foundations (1 December 2026)
+## v1.8.0 - Foundations (1 December 2026)
 Full screen on PC, phones and the Windows app (F key, full screen button, automatic on START on touch devices)
 The playing field fills the screen, with sharper graphics; the stage scenery continues around it
 Ground marks show where a bat is about to land (Visual aids setting)
