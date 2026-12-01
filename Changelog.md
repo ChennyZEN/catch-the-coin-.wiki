@@ -9,7 +9,7 @@ Balance tuned with the balance bot: slower start, smaller bat hitbox in stages 1
 Fixed 240 Hz game logic: the Daily Challenge is the same on every screen
 Safe areas for phones with a notch; How to Play explains full screen on iPhone
 
-v1.7.2 - Welcome aboard (30 November 2026)
+## v1.7.2 - Welcome aboard (30 November 2026)
 Welcome tour on first launch, plus short tips the first time you meet something new
 Codex: 21 cards that unlock as you play
 New icon HUD: power-ups, Fever and combo show a circular timer
