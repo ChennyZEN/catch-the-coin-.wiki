@@ -1,73 +1,90 @@
-# Changelog
+## v1.8.1 - Stability First (12 December 2026)
+- Saves: warning and no overwrite when another tab has newer progress; one backup before every reset or import, with PREVIEW BACKUP; failed imports are undone; damaged saves are recovered from the previous copy
+- Keyboard: Enter and Space press the selected button; arrow keys work on the volume and sensitivity sliders; game keys keep working after using a slider
+- Automatic pause when the game loses focus (also during the countdown); movement stops on resume
+- Web app: an interrupted download no longer activates a half-downloaded version; offline music supports more kinds of requests
+- No changes to rules, scoring or difficulty
 
-## v1.8.0
-Full screen on PC, phones and the Windows app (F key, full screen button, automatic on START on touch devices)
-The playing field fills the screen, with sharper graphics; the stage scenery continues around it
-Ground marks show where a bat is about to land (Visual aids setting)
-Stage and wave titles higher and smaller; FEVER! shorter
-Balance tuned with the balance bot: slower start, smaller bat hitbox in stages 1-5, Snake and Checker one stage later, longer warning for fast bats late in the run, more items late in the run
-Fixed 240 Hz game logic: the Daily Challenge is the same on every screen
-Safe areas for phones with a notch; How to Play explains full screen on iPhone
+## v1.8.0 - Foundations (1 December 2026)
+- Full screen on PC, phones and the Windows app (F key, full screen button, automatic on START on touch devices)
+- The playing field fills the screen, with sharper graphics; the stage scenery continues around it
+- Ground marks show where a bat is about to land (Visual aids setting)
+- Stage and wave titles higher and smaller; FEVER! shorter
+- Balance tuned with the balance bot: slower start, smaller bat hitbox in stages 1-5, Snake and Checker one stage later, longer warning for fast bats late in the run, more items late in the run
+- Fixed 240 Hz game logic: the Daily Challenge is the same on every screen
+- Safe areas for phones with a notch; How to Play explains full screen on iPhone
 
-## v1.7.2
-Welcome tour on first launch, plus short tips the first time you meet something new
-Codex: 21 cards that unlock as you play
-New icon HUD: power-ups, Fever and combo show a circular timer
-Graphics & Accessibility settings: quality, screen shake, colorblind mode, high contrast, sensitivity, vibration
-Export and import your progress (file or code) between the Itch.io, web app and Windows versions
-2 new achievements (27 in total)
-"Reset data" moved to Settings > Saves =====
+## v1.7.2 - Welcome aboard (30 November 2026)
+- Welcome tour on first launch, plus short tips the first time you meet something new
+- Codex: 21 cards that unlock as you play
+- New icon HUD: power-ups, Fever and combo show a circular timer
+- Graphics & Accessibility settings: quality, screen shake, colorblind mode, high contrast, sensitivity, vibration
+- Export and import your progress (file or code) between the Itch.io, web app and Windows versions
+- 2 new achievements (27 in total)
+- "Reset data" moved to Settings > Saves
 
-## v1.7.0
-- Near-miss bonus and Fever
-- Biome rules: Night limits vision, Storm brings wind
-- Six hand-designed wave patterns with a safe path and a coin trail
-- New difficulty curve and a stage every 20 coins
-- Hit-stop and a shattering death
+## v1.7.1 - Your progress (28 November 2026)
+- Player level and XP: every finished run earns XP (shown in the menu and on Game Over)
+- 3 daily missions (easy, medium, hard) with a day streak
+- History of your last 20 games, with averages and a "Copy data" button
+- 10 new achievements (25 in total)
+- New Progress screen
+
+## v1.7.0 - Polish and offline play (25 November 2026)
+- Near-miss bonus: pass close to a bat without touching it for points (and extra time in Time Attack)
+- Fever: build the bar with coins and near-misses for double points and a stronger magnet
+- Biome rules: Night limits your vision, Storm brings wind gusts
+- Six hand-designed wave patterns with a guaranteed safe path and a coin trail
+- New difficulty curve: a gentler start, then rising pressure and breathers after each wave
+- Hit-stop and a shattering death for more impact
 - 4 new achievements (15 in total) and new stats
-- Saves with a version number and automatic backup
+- Saves now have a version number and an automatic backup before migrating
 
-## v1.6.1
-- Windows version (.exe): a portable app, no installation needed                 
+## v1.6.1 (23 November 2026)
+- Windows version (.exe): a portable app, no installation needed
 
-## v1.6.0
-- Installable app (PWA) with offline play, on the GitHub Pages version
-- Smoother controls (soft acceleration) and adaptive quality
+## v1.6.0 (22 November 2026)
+- Installable app (PWA) with offline play, available on the GitHub Pages version
+- Smoother controls: the character now accelerates and brakes softly
+- Adaptive quality: fewer effects on slow devices
 - New animations for the player, coins, golden coin, bats, power-ups and menus
 - "Install app" button in Settings
 
-## v1.5.0
-- Character skins with a Customize screen (Green at 500 total coins, Pink at 1000)
-- New achievement: Wardrobe (11 in total)
-- Skins unlocked shown in Stats and announced in-game
-- Main menu artwork back to a single spinning coin
+## v1.5.0 - Skins and Customize (21 November 2026)
+- Unlockable character skins with a new Customize screen (Green at 500 total coins, Pink at 1000)
+- New "Wardrobe" achievement (11 achievements in total)
+- Skins unlocked are shown in Stats and announced in-game
 
-## v1.4.1
-- Cleaner main menu: on-screen controls and credits moved to How to Play and Settings
-- New menu artwork showing coins, bats and power-ups
-- Removed the byline from the menu title
+For older versions, see the [README](https://github.com/ChennyZEN/catch-the-coin-#version-history).
 
-## v1.4.0
-- Game modes: Classic, Daily Challenge, Time Attack and Zen 
-- Statistics and 10 achievements, saved in your browser
-- New How to Play, Stats and Settings screens
-- English and Italian interface
+## v1.4.1 - Cleaner menu (21 November 2026)
+- Cleaner main menu: the on-screen controls moved to How to Play and the credits to Settings
+- New menu artwork with the player, coins, a golden coin, bats and the three power-ups
+- The title now reads just "Catch the Coin"
+- No gameplay changes
 
-## v1.3.0
+## v1.4.0 - Game modes, stats and achievements (19 November 2026)
+- Four game modes: Classic, Daily Challenge, Time Attack and Zen (keys 1-4 in the menu)
+- Statistics with a record for each mode, and 10 achievements with in-game notifications
+- New How to Play, Stats and Settings screens (volumes, sound, language, reset data)
+- English and Italian interface, picked from the browser
+
+## v1.3.0 - Power-ups, combos and waves (18 November 2026)
 - Power-ups: shield, magnet and slow-mo
-- Rare golden coin (worth 5) and a combo multiplier up to x5
-- Zig-zag and fast bats with a warning mark
-- Stages every 25 coins with themed backgrounds and warning waves
-- Music speeds up slightly with each stage
+- Rare golden coin worth 5 points, and a combo multiplier up to x5
+- Zig-zag and fast bats, with a warning mark before they enter
+- Stages every 25 coins with themed backgrounds (Cave, Night, Storm) and warning waves that always leave a free lane
+- Difficulty scales with the coins you catch; records from older versions are not comparable
 
-## v1.2.0
-- Particles, "+1" popups, screen shake and flash on death
+## v1.2.0 - Game feel (18 November 2026)
+- Particles, "+1" popups, screen shake and a flash on death
 - Smaller hitboxes and a "safe lane" rule for bat spawns
-- Music/SFX volume sliders, mute key and saved settings
-- 3-2-1 countdown, fullscreen key and light animations
+- Music and SFX volume sliders, mute key and saved settings
+- 3-2-1 countdown and light animations
 
-## v1.1.0
-- Rebalanced difficulty and English interface
+## v1.1.0 (16 November 2026)
+- Rebalanced difficulty: faster player and falling objects, more bats
+- English interface, new main menu and cover
 
 ## v1.0.0
 - First public release

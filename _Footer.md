@@ -1,0 +1,1 @@
+Catch the Coin v1.8.1 · [Play on Itch.io](https://chennyzen.itch.io/catch-the-coin) · [Web app](https://chennyzen.github.io/catch-the-coin-/) · [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) · MIT license

@@ -1,25 +1,38 @@
-Saves
 Your progress (level, XP, stats, records, achievements, missions, history, Codex and settings) is saved in your browser. The Itch.io version, the web app and the Windows app each keep their own copy.
 
-Use Settings > Saves to move it from one version to another.
+Use **Settings > Saves** to move it from one version to another.
 
-Export
-Press EXPORT PROGRESS. The game:
+## Export
+Press **EXPORT PROGRESS**. The game:
+- downloads a file named `catch-the-coin-save-YYYY-MM-DD.json` (where the browser allows downloads)
+- shows a code starting with `CTC1:` and copies it to the clipboard when possible (otherwise select it and press Ctrl+C)
 
-downloads a file named catch-the-coin-save-YYYY-MM-DD.json (where the browser allows downloads)
-shows a code starting with CTC1: and copies it to the clipboard when possible (otherwise select it and press Ctrl+C)
-Import
-Open the other version of the game and go to Settings > Saves.
-Paste the code in the box and press IMPORT CODE, or press FROM FILE and choose the exported file.
-Check the preview (version, level, games, Classic record) and press CONFIRM IMPORT within 6 seconds.
+## Import
+1. Open the other version of the game and go to Settings > Saves.
+2. Paste the code in the box and press **IMPORT CODE**, or press **FROM FILE** and choose the exported file.
+3. Check the preview (version, level, games, Classic record) and press **CONFIRM IMPORT** within 6 seconds.
+
 The game reloads with the imported progress.
 
-Importing replaces the progress already in that version. A backup of the old data is kept in the browser.
+**Importing replaces the progress already in that version.** A backup of the old data is kept on this device (see "Backup" below). If something goes wrong during the import, the game puts your previous progress back.
 
 The game refuses files that are not Catch the Coin saves, saves from a newer version of the game, and files that are too big.
 
-Reset data
-RESET DATA (press twice to confirm) deletes your progress in this version. Your settings are kept.
+## Reset data
+**RESET DATA** (press twice to confirm) deletes your progress in this version. Your settings are kept.
 
-Updates
+## Backup
+Before every reset or import, the game keeps **one** backup of your progress and settings on this device. To bring it back:
+1. Go to Settings > Saves and press **PREVIEW BACKUP**.
+2. Check the preview (level, games, Classic record) and press **CONFIRM IMPORT**.
+
+The next reset or import replaces this backup. Changing the text in the box cancels a pending confirmation.
+
+## Two tabs open
+If you play in two tabs (or windows) at the same time, the older one shows a warning and does not save, so it can't overwrite the progress of the other. Runs played in different tabs are not merged: export your progress from the old tab if you want to keep it, then reload it.
+
+## Damaged saves
+If your progress can't be read, the game tries to load the previous copy it keeps on this device. Export important saves before clearing your browser data.
+
+## Updates
 Updating the game never deletes your progress. When the save format changes, the game makes an automatic backup first.

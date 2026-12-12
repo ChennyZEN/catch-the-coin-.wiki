@@ -1,0 +1,34 @@
+How a new version is published. Everything after the tag is automatic.
+
+## 1. Before the release
+- `npm test`: all automatic tests must pass.
+- `npm run balance`: the balance robot plays about 880 runs (about 10 minutes) and writes `balance-reports/vX.Y.Z.md` and `.json`. A report with a BLOCK stops the release (see [[Balance reports]]).
+- `tools/check.ps1` (VS Code: Ctrl+Shift+B): checks files, version numbers, conflict markers, syntax, tests, and that the balance report exists, has no blocks and matches the current game files.
+- The version number must match in `index.html` (label and `?v=`), `sw.js`, `package.json`, the README and `release-notes/vX.Y.Z.md`.
+
+## 2. Commit and dry run
+- Commit the changed files (listed one by one) and push to `main`.
+- On GitHub: Actions > Release > **Run workflow**. This dry run checks everything and builds the zip and the exe without publishing anything.
+
+## 3. Tag
+```
+git tag vX.Y.Z
+git push origin vX.Y.Z
+```
+
+## 4. What the workflow does
+**Job `release`** (Ubuntu):
+1. Reads the version from `index.html` and checks that it matches the tag.
+2. Checks that all files exist (with exact upper/lower case, like the Itch.io server) and that there are no conflict markers.
+3. Runs the tests, checks the balance report, and runs a quick balance check on GitHub's machine.
+4. Builds the game folder and `catch-the-coin-vX.Y.Z.zip`.
+5. Creates the GitHub Release with the release notes, the zip and the balance report.
+6. Uploads the game to Itch.io (HTML5 channel).
+
+**Job `deploy-pages`:** publishes the web app on GitHub Pages.
+
+**Job `exe`** (Windows): builds the portable `.exe` with Electron, adds it to the GitHub Release and uploads it to Itch.io (Windows channel).
+
+## 5. After the release
+- Itch.io devlog and description.
+- Wiki update.
