@@ -1,0 +1,39 @@
+Answers to the most common questions. If your problem is not here, write in the comments on Itch.io or open a [GitHub issue](https://github.com/ChennyZEN/catch-the-coin-/issues).
+
+## Playing
+**The game feels too hard at the start. Is it supposed to?**
+Since v1.8.2 Classic and Daily start more gently: objects are more spaced out until your 40th coin, wave warnings last longer and no random objects fall during them in the first stages. Full difficulty arrives at stage 10. See [[Game Mechanics|Game-Mechanics]].
+
+**I died to a bat I couldn't avoid.**
+Before every release a robot checks hundreds of runs, and so far no death without an escape route has been found (see [[Balance reports]]). During waves, follow the coin trail: it always shows the safe path. If you think you found a real trap, please report it with the stage and wave name.
+
+**The game paused by itself.**
+It pauses when it loses focus: when you switch window or tab, or click outside the game. Press P, Esc or the resume button to continue.
+
+**Today's Daily is different from my friend's.**
+The Daily is the same for everyone on the same day **and the same version**. Since v1.8.2 changed the difficulty curve, a player on an older version gets a different run. Update the game (see below) to compare scores fairly.
+
+## Saves
+**Is my progress shared between Itch.io, the web app and the Windows app?**
+No, each version keeps its own copy. Use Export and Import in Settings > Saves to move it (see [[Saves]]).
+
+**Will an update delete my progress?**
+No. Updates never delete progress, and when the save format changes the game makes a backup first.
+
+**The game says another tab has newer progress.**
+You have the game open in two tabs or windows. The older one stops saving so it can't overwrite the other. Close it, or export from it first if you want to keep its runs.
+
+**I reset or imported by mistake.**
+Go to Settings > Saves > PREVIEW BACKUP: the game keeps one backup from before the last reset or import.
+
+## Updates and versions
+**How do I know which version I have?**
+The version number is shown under the title in the main menu (for example v1.8.2).
+
+**How do I update?**
+- Itch.io: reload the page.
+- Web app: it updates itself when you open it; if you still see the old version, close it completely and open it again.
+- Windows: download the new `.exe` from [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
+
+**Can I play offline?**
+Yes, with the installed web app or the Windows app (see [[Install as an App]]).

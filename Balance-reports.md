@@ -9,17 +9,18 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v1.8.1 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 |
-| --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s |
-| Average: median run | 137 s | 98 s | 98 s |
-| Expert: median stage | 27 | 27 | 27 |
-| Expert deaths caused by fast bats | 49% | 35% | 35% |
-| Deaths with no possible escape | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes |
+## v1.8.2 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 |
+| --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% |
+| Expert: median stage | 27 | 27 | 27 | 25 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes |
 
-v1.8.1 does not change the gameplay: its numbers are the same as v1.8.0. The average profile still plays about 29% shorter runs than in v1.7.2; this is noted for a future balance update.
+v1.8.2 "Fair Play" makes Classic and Daily fairer in the first stages. The report has one warning: the average profile's runs are 44% longer than in v1.8.1. This was the goal (it brings the average player back to about the v1.7.2 level), so it did not block the release. Expert runs are a little shorter (median stage 27 to 25), and the Checker wave is still hard for beginners. Time Attack and Zen are unchanged.
 
 ## Limits
 - The robot's skill levels are assumptions about human reflexes: comparisons between versions are more reliable than the absolute numbers.

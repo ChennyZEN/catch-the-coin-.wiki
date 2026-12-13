@@ -11,9 +11,11 @@
 - [Settings](Settings)
 - [Saves](Saves)
 - [Install as an App](Install-as-an-App)
+- [FAQ](FAQ)
 
 **Project**
 - [Changelog](Changelog)
 - [Roadmap](Roadmap)
 - [Balance reports](Balance-reports)
 - [Release Process](Release-Process)
+- [Credits](Credits)

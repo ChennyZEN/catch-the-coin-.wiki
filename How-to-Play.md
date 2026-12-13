@@ -19,13 +19,14 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 | Coin | +1 point, multiplied by your combo |
 | Golden coin | +5 points |
 | Bat | Ends the run (in Time Attack it costs 5 seconds) |
-| Zig-zag bat | Weaves left and right as it falls |
-| Fast bat | Falls much faster; a red "!" mark warns you before it drops |
+| Zig-zag bat | Weaves left and right as it falls (from stage 2) |
+| Fast bat | Falls 1.6 times faster; a red "!" mark warns you before it drops (from stage 3) |
 | Shield | Absorbs one bat |
 | Magnet | Pulls coins towards you for 6 seconds |
 | Slow-mo | Slows everything down for 5 seconds |
 
 ## Tips
+- **Read the wave warning:** in Classic and Daily, up to stage 9 no new random objects fall while "WARNING: WAVE" is on screen. Use that time to move towards the first coin of the trail, but keep dodging the bats that are already falling.
 - **Follow the coin trail during waves:** every wave has a guaranteed safe path, and the coins show it.
 - **Watch the ground:** when a bat is less than a second away, a glowing mark on the ground shows where it will land. The colour matches the bat.
 - **Near-misses pay:** passing close to a bat without touching it gives bonus points and fills the Fever bar.
@@ -40,7 +41,7 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 The playing field keeps the same 3:4 shape on every screen, so nobody gets an advantage from a wider display. Around it, the scenery of the current stage continues in darker colours.
 
 ## New players
-The first time you open the game, a short welcome tour explains the basics. You can replay it from How to Play > WELCOME TOUR. During a run, a short tip appears the first time you meet something new.
+The first time you open the game, a short welcome tour explains the basics. You can replay it from How to Play > WELCOME TOUR. During a run, a short tip appears the first time you meet something new (see [[Codex]]).
 
 ## HUD
 - Top left: score, and round icons for active power-ups, Fever and your combo. The ring around each icon empties as its time runs out; for the combo it fills up towards the next multiplier.

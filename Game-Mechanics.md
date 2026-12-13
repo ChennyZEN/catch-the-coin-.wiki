@@ -1,8 +1,28 @@
+How the game works under the hood. Unless a section says otherwise, the rules are the same in every mode; the [[Game Modes|Game-Modes]] page lists what each mode changes.
+
 ## Speed and stages
 - Every coin you catch makes the objects fall a little faster and your character move a little faster (up to a limit).
 - Every **20 coins** a new stage begins: a banner shows its number, and a warning wave starts.
-- The game gets busier too: objects arrive more often, and more of them are bats. After stage 5 the pressure keeps rising, but more slowly.
-- In the first five stages the bats' hitbox is a little smaller, so near misses by a few pixels are forgiven while you learn.
+- The game gets busier too: objects arrive more often, and more of them are bats.
+- **Gentle opening (Classic and Daily):** at the start, objects fall a little farther apart (0.18 seconds more). This extra time shrinks with every coin and disappears at 40 coins.
+- **Gradual pressure (Classic and Daily):** from stage 6 to stage 10 the share of bats rises step by step (from 53% to 60%) instead of jumping all at once. Stage 10 is full difficulty.
+- **Bat hitbox:** in the first five stages the bats' hitbox is smaller (62% of the sprite), so near misses by a few pixels are forgiven while you learn. In Classic and Daily it then grows a little each stage and reaches its full size (70%) at stage 10. In Time Attack it switches to full size at stage 6.
+
+## Difficulty at a glance (Classic and Daily)
+| Stage | What changes |
+| --- | --- |
+| 1 | Gentle opening: extra time between objects, small bat hitbox, few bats |
+| 2 | First waves (Wall, Stairs, Arrow) and zig-zag bats; Night zone |
+| 3 | Fast bats; Storm zone |
+| 4 | Snake and Pincer waves |
+| 5 | Last stage with the long (1.8 s) wave warning |
+| 6 | Bats become more frequent and the hitbox starts to grow, step by step |
+| 7 | Stairs gets its narrow 1-lane path |
+| 8 | Checker wave (with slower rows at first) |
+| 10 | Full difficulty: 60% bats, full-size hitbox, random objects also during wave warnings (except Checker, until stage 13) |
+| 14 | Checker reaches its normal speed |
+
+The extra time of the gentle opening fades with every coin and is gone at 40 coins (around stage 3).
 
 ## Bats
 | Bat | From stage | Behaviour |
@@ -16,16 +36,20 @@ New bats never close every gap at once: there is always a safe lane.
 ## Waves
 At the start of each stage (from stage 2), "WARNING: WAVE" and the wave's name appear, then a hand-designed pattern of bats falls in rows. Every wave has a guaranteed safe path, shown by a trail of coins. After a wave, you get a short break without bats.
 
-| Wave | From stage |
-| --- | --- |
-| Wall | 2 |
-| Stairs | 2 |
-| Arrow | 2 |
-| Snake | 4 |
-| Pincer | 4 |
-| Checker | 6 |
+**The warning (Classic and Daily):** it lasts 1.8 seconds up to stage 5 and 1.6 seconds after that. Up to stage 9, no new random objects fall during the warning, so you can read the wave and get ready (bats already on screen keep falling: keep dodging them).
 
-The rows get closer together in later stages.
+| Wave | From stage (Classic, Daily) | From stage (Time Attack) |
+| --- | --- | --- |
+| Wall | 2 | 2 |
+| Stairs | 2 | 2 |
+| Arrow | 2 | 2 |
+| Snake | 4 | 4 |
+| Pincer | 4 | 4 |
+| Checker | 8 | 6 |
+
+The rows get closer together in later stages. Other details in Classic and Daily:
+- **Stairs** keeps its wide corridor (3 lanes) up to stage 6; the narrow 1-lane path starts at stage 7.
+- **Checker:** follow the coins. Up to stage 13 no random objects fall during its warning and its rows, and the rows start half a second apart; they get closer each stage and reach the normal speed (0.42 seconds) at stage 14.
 
 ## Combo
 Catch coins without missing one:

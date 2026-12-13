@@ -1,3 +1,14 @@
+Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
+
+## v1.8.2 - Fair Play (13 December 2026)
+- Classic and Daily only: objects start 0.18 seconds farther apart; the extra time shrinks with each coin and ends at 40 coins
+- Wave warning lasts 1.8 seconds up to stage 5 (1.6 after); no new random objects during the warning up to stage 9
+- Stairs keeps its wide corridor up to stage 6; the narrow path starts at stage 7
+- Bat chance rises gradually from 53% at stage 6 to 60% at stage 10; bat hitbox grows from 62% at stage 5 to 70% at stage 10
+- Checker appears from stage 8; up to stage 13 no random objects during its warning and rows, and rows start 0.5 seconds apart, back to 0.42 seconds at stage 14
+- Time Attack and Zen unchanged; saves, scores, settings and unlocks are kept
+- The same Daily date can give a different run than in older versions
+
 ## v1.8.1 - Stability First (12 December 2026)
 - Saves: warning and no overwrite when another tab has newer progress; one backup before every reset or import, with PREVIEW BACKUP; failed imports are undone; damaged saves are recovered from the previous copy
 - Keyboard: Enter and Space press the selected button; arrow keys work on the volume and sensitivity sliders; game keys keep working after using a slider
@@ -55,8 +66,6 @@
 - New "Wardrobe" achievement (11 achievements in total)
 - Skins unlocked are shown in Stats and announced in-game
 
-For older versions, see the [README](https://github.com/ChennyZEN/catch-the-coin-#version-history).
-
 ## v1.4.1 - Cleaner menu (21 November 2026)
 - Cleaner main menu: the on-screen controls moved to How to Play and the credits to Settings
 - New menu artwork with the player, coins, a golden coin, bats and the three power-ups
@@ -88,3 +97,6 @@ For older versions, see the [README](https://github.com/ChennyZEN/catch-the-coin
 
 ## v1.0.0
 - First public release
+
+---
+Detailed release notes (from v1.3.0) are in the [release-notes](https://github.com/ChennyZEN/catch-the-coin-/tree/main/release-notes) folder.

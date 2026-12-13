@@ -13,4 +13,4 @@ The first time a card unlocks during a run, a short tip appears at the top of th
 
 Two achievements are linked to the Codex: **Explorer** (half of the cards) and **Encyclopedia** (all 21).
 
-Since v1.8.0 Snake and Pincer appear from stage 4 and Checker from stage 6, so those cards take a little longer to unlock.
+Snake and Pincer appear from stage 4. Since v1.8.2 Checker appears from stage 8 in Classic and Daily (stage 6 in Time Attack), so its card takes a little longer to unlock.

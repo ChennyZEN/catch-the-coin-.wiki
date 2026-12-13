@@ -1,3 +1,5 @@
+All options are saved on this device. Graphics and accessibility options never change the rules of the game.
+
 ## Main settings
 - **Sound** on/off (also M during a game), **music** and **SFX** volume
 - **Biome effects:** Night and Storm rules on or off (always on in the Daily, always off in Zen)
