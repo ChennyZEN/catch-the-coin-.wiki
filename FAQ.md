@@ -26,9 +26,12 @@ You have the game open in two tabs or windows. The older one stops saving so it 
 **I reset or imported by mistake.**
 Go to Settings > Saves > PREVIEW BACKUP: the game keeps one backup from before the last reset or import.
 
+**An achievement message appeared a few seconds late.**
+That is on purpose (since v1.8.3): while a wave or wind warning is on screen, achievement, skin and tip messages wait so they don't cover the warning. They appear right after.
+
 ## Updates and versions
 **How do I know which version I have?**
-The version number is shown under the title in the main menu (for example v1.8.2).
+The version number is shown under the title in the main menu (for example v1.8.3).
 
 **How do I update?**
 - Itch.io: reload the page.

@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v1.8.2 "Fair Play"** (13 December 2026)
+**Current version: v1.8.3 "Feedback and HUD"** (14 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,12 +11,13 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v1.8.2
-- A gentler opening in Classic and Daily: more time between objects until your 40th coin
-- Longer wave warnings (1.8 seconds up to stage 5), and no random objects during the warning up to stage 9
-- Harder waves arrive later: narrow Stairs from stage 7, Checker from stage 8
-- The climb to full difficulty is gradual, from stage 6 to stage 10
-- Time Attack and Zen are unchanged; your saves, records and settings are kept
+## What's new in v1.8.3
+- Coins caught one after another add up in a single "+N (xN)"
+- Bats are always drawn above effects and texts, so you always see where they are going
+- Magnet, Slow-Mo and Fever blink and play one soft sound in their last 2 seconds, and a message tells you when they end
+- Wave and wind warnings have a danger icon and come before achievement and tip messages
+- The current stage is always shown at the top of the screen
+- Same gameplay as v1.8.2: same difficulty, same scores, same Daily Challenge
 
 Full history in the [[Changelog]].
 

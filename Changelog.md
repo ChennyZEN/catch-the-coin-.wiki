@@ -1,5 +1,15 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v1.8.3 - Feedback and HUD (14 December 2026)
+- Coins caught within 0.3 seconds of each other add up in a single "+N (xN)" text
+- Sparks and rings are drawn under the bats; a score text over a bat becomes transparent
+- Last 2 seconds of Magnet, Slow-Mo and Fever: the icon ring and timer blink white and one soft sound plays (silent with sound off); a short message shows when the bonus ends
+- Wave and wind warnings show a danger icon; achievement, skin and tip messages wait until the warning ends
+- The current stage is always visible: centre top in Classic and Daily, under the timer in Time Attack and Zen
+- The safe-path arrow of a wave is no longer hidden by the HUD icons
+- With "Reduce motion" in your system, warnings and timers do not blink and texts do not float
+- No changes to rules, scoring or difficulty: the balance robot gave identical results to v1.8.2 in all 883 runs
+
 ## v1.8.2 - Fair Play (13 December 2026)
 - Classic and Daily only: objects start 0.18 seconds farther apart; the extra time shrinks with each coin and ends at 40 coins
 - Wave warning lasts 1.8 seconds up to stage 5 (1.6 after); no new random objects during the warning up to stage 9

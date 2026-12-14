@@ -2,7 +2,7 @@ How the game works under the hood. Unless a section says otherwise, the rules ar
 
 ## Speed and stages
 - Every coin you catch makes the objects fall a little faster and your character move a little faster (up to a limit).
-- Every **20 coins** a new stage begins: a banner shows its number, and a warning wave starts.
+- Every **20 coins** a new stage begins: a banner shows its number, and a warning wave starts. The current stage is also always shown at the top of the screen.
 - The game gets busier too: objects arrive more often, and more of them are bats.
 - **Gentle opening (Classic and Daily):** at the start, objects fall a little farther apart (0.18 seconds more). This extra time shrinks with every coin and disappears at 40 coins.
 - **Gradual pressure (Classic and Daily):** from stage 6 to stage 10 the share of bats rises step by step (from 53% to 60%) instead of jumping all at once. Stage 10 is full difficulty.

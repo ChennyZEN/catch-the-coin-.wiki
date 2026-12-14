@@ -9,16 +9,19 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v1.8.2 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 |
-| --- | --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s | 67 s |
-| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% |
-| Average: median run | 137 s | 98 s | 98 s | 140 s |
-| Average: reaches stage 10 | - | 18% | 18% | 31% |
-| Expert: median stage | 27 | 27 | 27 | 25 |
-| Deaths with no possible escape | 0 | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes |
+## v1.8.3 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 |
+| --- | --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% |
+| Expert: median stage | 27 | 27 | 27 | 25 | 25 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes |
+
+v1.8.3 "Feedback and HUD" only changes what you see and hear. The robot played the same 883 runs on v1.8.2 and on v1.8.3 and every number came out identical, with no blocks and no warnings: the new feedback does not change the game.
+
 
 v1.8.2 "Fair Play" makes Classic and Daily fairer in the first stages. The report has one warning: the average profile's runs are 44% longer than in v1.8.1. This was the goal (it brings the average player back to about the v1.7.2 level), so it did not block the release. Expert runs are a little shorter (median stage 27 to 25), and the Checker wave is still hard for beginners. Time Attack and Zen are unchanged.
 

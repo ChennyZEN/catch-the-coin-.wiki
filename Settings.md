@@ -20,5 +20,7 @@ All options are saved on this device. Graphics and accessibility options never c
 
 None of these options changes the rules: the Daily Challenge stays the same for everyone.
 
+**Reduce motion (system setting):** if "Reduce motion" is on in your device or browser, the game also stops blinking warnings and timers, score texts do not float up, and the wave arrow stays still (since v1.8.3).
+
 ## Saves
 Export, import and reset your progress: see [[Saves]].

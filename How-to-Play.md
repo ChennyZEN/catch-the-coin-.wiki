@@ -45,5 +45,9 @@ The first time you open the game, a short welcome tour explains the basics. You 
 
 ## HUD
 - Top left: score, and round icons for active power-ups, Fever and your combo. The ring around each icon empties as its time runs out; for the combo it fills up towards the next multiplier.
+- **Bonus about to end:** in the last 2 seconds of Magnet, Slow-Mo and Fever the ring and its timer blink white and a soft sound plays once. When the bonus ends, a short message (for example "MAGNET OVER") appears above your character.
+- Top centre: the current stage (in Time Attack and Zen, under the timer).
 - Top right: speed and the pause button.
 - The Fever bar fills up at the top of the screen.
+- **Coins:** coins caught one after another add up in a single "+N (xN)" text. Texts and sparks never hide a bat: bats are drawn above them, and a text over a bat becomes transparent.
+- **Warnings first:** wave and wind warnings have a red or white danger icon. While one is on screen, achievement, skin and tip messages wait and appear right after.
