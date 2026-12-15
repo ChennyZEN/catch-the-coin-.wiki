@@ -9,5 +9,8 @@ Catch the Coin is made by **ChennyZEN**. The code was written with the help of C
 | Main menu | "Crystal Cave (song18)" | The Cynic Project - pixelsphere.org | CC0 / public domain |
 | In game | "Enchanted Tiki 86" | cynicmusic.com | CC0 / public domain |
 
+## Font
+- **Exo 2** - The Exo 2 Project Authors ([github.com/googlefonts/Exo-2.0](https://github.com/googlefonts/Exo-2.0)), SIL Open Font License 1.1. The license text is in `Assets/exo2-OFL.txt`
+
 ## License
 The source code is released under the [MIT license](https://github.com/ChennyZEN/catch-the-coin-/blob/main/LICENSE). The full credits are also in [CREDITS.txt](https://github.com/ChennyZEN/catch-the-coin-/blob/main/CREDITS.txt) and in Settings inside the game.

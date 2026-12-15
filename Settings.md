@@ -9,10 +9,10 @@ All options are saved on this device. Graphics and accessibility options never c
 ## Graphics & Accessibility
 | Option | Values | What it does |
 | --- | --- | --- |
-| Quality | Auto / High / Low | Auto lowers the effects on slow devices; High and Low force them. On Low, the area around the field is a plain colour |
+| Quality | Auto / High / Low | Auto lowers the effects on slow devices; High and Low force them. On Low, the area around the field is a plain colour and the neon glows and neon floor are off, in the menus too (since v1.9.0) |
 | Screen shake | On / Reduced / Off | Shake and zoom on impacts. "Reduce motion" in your system turns them off anyway |
 | Colorblind mode | On / Off | Zig-zag bats turn blue with a wave mark, fast bats turn orange |
-| High contrast | On / Off | Darker background, outlined bats, bolder HUD text and buttons |
+| High contrast | On / Off | Darker background, outlined bats, bolder HUD text and buttons; no neon glow (since v1.9.0) |
 | Visual aids | On / Off | A glowing mark on the ground shows where a bat is about to land (on by default) |
 | Auto full screen | On / Off | Phones and tablets only: full screen when you press START (on by default) |
 | Sensitivity | 50% - 150% | How quickly the character follows the mouse or your finger (keyboard unchanged) |

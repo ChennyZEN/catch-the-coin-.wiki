@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v1.8.3 "Feedback and HUD"** (14 December 2026)
+**Current version: v1.9.0 "Neon Restyle"** (15 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,13 +11,14 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v1.8.3
-- Coins caught one after another add up in a single "+N (xN)"
-- Bats are always drawn above effects and texts, so you always see where they are going
-- Magnet, Slow-Mo and Fever blink and play one soft sound in their last 2 seconds, and a message tells you when they end
-- Wave and wind warnings have a danger icon and come before achievement and tip messages
-- The current stage is always shown at the top of the screen
-- Same gameplay as v1.8.2: same difficulty, same scores, same Daily Challenge
+## What's new in v1.9.0
+- One neon look for menus, settings, pause and game over: same buttons, colours and titles everywhere
+- New font, Exo 2, included in the game so it also works offline
+- The selected option has a gold border and a gold bar underneath, easy to spot even without colours
+- Keyboard focus looks the same on every button and slider
+- Neon glow only on the score, banners and countdown; danger warnings stay sharp
+- Glows switch off with Quality on Low and with High contrast
+- Same gameplay as v1.8.3: same difficulty, same scores, same Daily Challenge
 
 Full history in the [[Changelog]].
 

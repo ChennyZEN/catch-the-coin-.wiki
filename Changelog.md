@@ -1,5 +1,16 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v1.9.0 - Neon Restyle (15 December 2026)
+- Menus, settings, graphics & accessibility, saves, pause and game over share one neon style: dark buttons with a neon outline, same colours, spacing and titles
+- New font Exo 2 (SIL Open Font License), included in the game and in the offline cache
+- Selected mode, language, skin or Codex card: gold border plus a gold bar underneath (visible without colours)
+- One keyboard focus style for buttons, cards, sliders and text boxes
+- Neon glow on the score, stage banner, FEVER and countdown; danger warnings without glow
+- Neon border around the field and a faint, still neon floor at the bottom (one colour per biome)
+- Quality on Low and High contrast switch off all glows and the neon floor
+- Button texts are now all in capitals
+- No changes to rules, scoring or difficulty: the balance robot gave identical results to v1.8.3 in all 883 runs
+
 ## v1.8.3 - Feedback and HUD (14 December 2026)
 - Coins caught within 0.3 seconds of each other add up in a single "+N (xN)" text
 - Sparks and rings are drawn under the bats; a score text over a bat becomes transparent
