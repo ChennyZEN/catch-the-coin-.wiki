@@ -1,4 +1,4 @@
-Choose the mode in the main menu (or press 1-4). Each mode keeps its own record.
+Choose the mode in the main menu (or press 1-4). Each mode keeps its own record. **Practice** has its own button and keeps no record.
 
 | Mode | Rules |
 | --- | --- |
@@ -6,6 +6,7 @@ Choose the mode in the main menu (or press 1-4). Each mode keeps its own record.
 | **Daily** | Like Classic, but with the same run for everyone on the same day. |
 | **Time Attack** | 60 seconds. Each bat costs 5 seconds instead of ending the run. |
 | **Zen** | 90 relaxed seconds. No bats, just coins. |
+| **Practice** | Replay one wave at the stage you choose, as many times as you like. |
 
 ## Classic
 The main mode. One bat ends the run. Every 20 coins a new stage begins, with a warning wave and a new zone. A beginner's run usually lasts about a minute; good players can go on for many minutes.
@@ -31,3 +32,13 @@ Since v1.8.2 the first minutes are fairer: a gentler opening, longer wave warnin
 - More golden coins, and the game speeds up at half the rate.
 - Coins give half the XP of the other modes.
 - Biome effects are always off.
+
+## Practice
+Added in v1.9.1. Open it with the PRACTICE button in the main menu.
+- **Choose a wave:** Wall, Stairs, Arrowhead, Snake, Pincer or Checker.
+- **Choose a stage** with - and +: from the first stage where that wave appears in Classic (2 for most waves, 4 for Snake and Pincer, 8 for Checker) up to stage 20. Falling speed, your speed and the hitboxes are the same as in Classic at that stage.
+- **Same seed:** the wave is exactly the same every time, so you can learn it. NEW SEED gives you a different version of the same wave.
+- Only the chosen wave falls: no random bats, no power-ups, no Fever. After each wave you get "CLEAR!" and it starts again.
+- One hit ends the session; the Practice screen shows how many waves you cleared and how many Perfect Dodges you made.
+- **Quick exit:** Esc (or the pause button), then EXIT. Enter or Space on the Practice screen starts again; Esc goes back to the menu.
+- Practice never changes your records, XP, level, missions, achievements, skins, Codex, stats or the Daily Challenge.

@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v1.9.0 "Neon Restyle"** (15 December 2026)
+**Current version: v1.9.1 "Practice & Perfect Dodge"** (15 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,22 +11,20 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v1.9.0
-- One neon look for menus, settings, pause and game over: same buttons, colours and titles everywhere
-- New font, Exo 2, included in the game so it also works offline
-- The selected option has a gold border and a gold bar underneath, easy to spot even without colours
-- Keyboard focus looks the same on every button and slider
-- Neon glow only on the score, banners and countdown; danger warnings stay sharp
-- Glows switch off with Quality on Low and with High contrast
-- Same gameplay as v1.8.3: same difficulty, same scores, same Daily Challenge
+## What's new in v1.9.1
+- **Practice:** pick any wave and stage from the main menu and replay it with the same seed, as many times as you like
+- **Perfect Dodge:** a bat that passes within 6 pixels of you without touching you gets its own message and sound, in every mode
+- New gameplay track, "Neon Overdrive", alternating with the original one
+- Cleaner main menu: modes in one column, everything fits on phones and PC; the title no longer bounces
+- Same scores and same Daily Challenge as v1.9.0: Practice never touches your records, XP or missions
 
 Full history in the [[Changelog]].
 
 ## Guide
 **Playing**
 - [[How to Play|How-to-Play]]: controls, objects, tips, full screen
-- [[Game Modes|Game-Modes]]: Classic, Daily, Time Attack, Zen
-- [[Game Mechanics|Game-Mechanics]]: stages, waves, combo, Fever, zones, XP
+- [[Game Modes|Game-Modes]]: Classic, Daily, Time Attack, Zen, Practice
+- [[Game Mechanics|Game-Mechanics]]: stages, waves, combo, near-miss, Perfect Dodge, Fever, zones, XP
 - [[Codex]]: the 21 cards you unlock while playing
 - [[Skins]]: how to unlock new looks
 

@@ -1,5 +1,15 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v1.9.1 - Practice & Perfect Dodge (15 December 2026)
+- New PRACTICE screen from the main menu: choose one of the six waves and a stage (from the first stage where that wave appears in Classic, up to stage 20)
+- The wave repeats with the same seed every time; NEW SEED gives another version of it. Speed and hitboxes are the same as in Classic at that stage
+- In Practice only the chosen wave falls (no random bats, power-ups or Fever); one hit ends the session with a summary; Esc then EXIT for a quick exit
+- Practice never changes records, XP, levels, missions, achievements, skins, Codex, stats or the Daily Challenge
+- Perfect Dodge: a bat that passes completely within 6 pixels of your hitbox, without touching you, shows "PERFECT DODGE!" with a ring and its own sound. In Classic, Daily and Time Attack it replaces the "CLOSE!" text and gives exactly the same near-miss points; in Practice it gives no points and is counted at the top
+- New gameplay track "Neon Overdrive" (by ChennyZEN, made with Google Lyria 4): during a run it alternates with "Enchanted Tiki 86"; both are cached for offline play
+- Main menu: the four modes are in one column with smaller text, and the whole menu fits on phones (portrait and landscape) and PC; the "Catch the Coin" title no longer bounces, the coin keeps spinning
+- No changes to rules, scoring or difficulty: the balance robot gave identical results to v1.9.0 in all 883 runs
+
 ## v1.9.0 - Neon Restyle (15 December 2026)
 - Menus, settings, graphics & accessibility, saves, pause and game over share one neon style: dark buttons with a neon outline, same colours, spacing and titles
 - New font Exo 2 (SIL Open Font License), included in the game and in the offline cache

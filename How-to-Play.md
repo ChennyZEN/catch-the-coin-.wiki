@@ -9,6 +9,7 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 | Automatic pause | Switch window (Alt+Tab) or tab | Click outside the game |
 | Mute | M | Settings |
 | Choose a mode | 1-4 in the menu | Mode buttons |
+| Practice: start again / exit | Enter or Space on the Practice screen; Esc then EXIT during a session | START / EXIT buttons |
 | Full screen | F | Full screen button (top right) |
 | Back | Esc | BACK button |
 | Volume and sensitivity | Arrow keys on the selected slider | Drag the slider |
@@ -29,7 +30,8 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 - **Read the wave warning:** in Classic and Daily, up to stage 9 no new random objects fall while "WARNING: WAVE" is on screen. Use that time to move towards the first coin of the trail, but keep dodging the bats that are already falling.
 - **Follow the coin trail during waves:** every wave has a guaranteed safe path, and the coins show it.
 - **Watch the ground:** when a bat is less than a second away, a glowing mark on the ground shows where it will land. The colour matches the bat.
-- **Near-misses pay:** passing close to a bat without touching it gives bonus points and fills the Fever bar.
+- **Near-misses pay:** passing close to a bat without touching it gives bonus points and fills the Fever bar. Within 6 pixels it becomes a **Perfect Dodge**.
+- **Stuck on a wave?** Replay it in Practice (main menu) with the same seed until you know it.
 - **Every death can be avoided:** the balance robot checks this before every release (see [[Balance reports]]).
 
 ## Full screen

@@ -9,16 +9,18 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v1.9.0 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s |
-| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% |
-| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s |
-| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% |
-| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 |
-| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes |
+## v1.9.1 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% |
+| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes |
+
+v1.9.1 "Practice & Perfect Dodge" adds a separate Practice mode and a Perfect Dodge message that gives the same points as a near-miss. The robot played the same 883 runs on v1.9.0 and on v1.9.1 and every number came out identical, with no blocks and no warnings.
 
 v1.9.0 "Neon Restyle" only changes the look. The robot played the same 883 runs on v1.8.3 and on v1.9.0 and every number came out identical, with no blocks and no warnings.
 

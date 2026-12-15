@@ -61,6 +61,13 @@ Missing a coin resets the combo.
 ## Near-miss
 Pass close to a bat (within a few pixels) without touching it: +2 points, more if you chain near-misses quickly. Near-misses fill the Fever bar, and in Time Attack they give back half a second.
 
+## Perfect Dodge
+Added in v1.9.1. If a bat passes **completely** within **6 pixels** of your hitbox without touching you, you get a white "PERFECT DODGE!" text, a ring and its own sound.
+- In Classic, Daily and Time Attack it replaces the "CLOSE!" text of that near-miss and gives exactly the same points: scores are not affected.
+- In Practice it gives no points and is counted at the top of the screen; two bats at once show "x2".
+- One per bat, and only once the bat is fully past you. A hit always wins, and it does not count while you are invulnerable (Time Attack, after a hit).
+- Why 6 pixels: at top speed your character moves about 4.2 pixels per game step, so a 6-pixel window can never be skipped. The result is the same on 30, 60 and 144 Hz screens.
+
 ## Fever
 Coins, golden coins and near-misses fill the Fever bar at the top of the screen. When it is full, Fever starts for 7 seconds: double points, a stronger magnet and more objects. Missing coins drains the bar a little.
 
