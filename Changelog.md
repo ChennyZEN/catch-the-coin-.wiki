@@ -1,5 +1,16 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v1.9.2 - Experimental Dash (16 December 2026)
+- New option DASH (EXPERIMENTAL) in Settings > Graphics & accessibility, off by default
+- With the option on, in Classic, Daily and Practice: a 110-pixel sprint in the direction you are moving (or the last direction you moved), then a 1.5-second cooldown. Keys W, Up arrow or X; a round DASH button on touch screens. Holding the key does not dash again
+- No invincibility: collisions are checked along the whole dash, so you can't pass through bats. A bat passed during a dash never counts as a Perfect Dodge. Time Attack and Zen have no Dash
+- A ring at the top left shows the cooldown and reads DASH when it is ready
+- Two new zones after the Storm: Fire (stage 4: lava glow, rising embers) and Ice (stage 5: snow, icicles). They only change the scenery. The loop now starts again from the Cave after stage 5, so Night and Storm come back every five stages instead of every three
+- Two new Codex cards (23 in total)
+- New final skin "Neon", unlocked at 2000 total coins, with a soft neon glow in game
+- Main menu: START is now right under the title, with record, progress, modes and the other buttons below
+- Difficulty curve, waves, power-ups and hitboxes are unchanged. Because Night and Storm appear less often, long runs are a little easier: the expert robot's median run went from 571 to 725 seconds
+
 ## v1.9.1 - Practice & Perfect Dodge (15 December 2026)
 - New PRACTICE screen from the main menu: choose one of the six waves and a stage (from the first stage where that wave appears in Classic, up to stage 20)
 - The wave repeats with the same seed every time; NEW SEED gives another version of it. Speed and hitboxes are the same as in Classic at that stage

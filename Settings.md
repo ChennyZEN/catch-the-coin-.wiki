@@ -1,8 +1,8 @@
-All options are saved on this device. Graphics and accessibility options never change the rules of the game.
+All options are saved on this device. Graphics and accessibility options never change the rules of the game, except the experimental Dash.
 
 ## Main settings
 - **Sound** on/off (also M during a game), **music** and **SFX** volume
-- **Biome effects:** Night and Storm rules on or off (always on in the Daily, always off in Zen)
+- **Biome effects:** Night and Storm rules on or off (Fire and Ice are scenery only) (always on in the Daily, always off in Zen)
 - **Language:** English or Italian
 - **Install app** (only on the web version, when the browser allows it; see [[Install as an App]])
 
@@ -17,8 +17,9 @@ All options are saved on this device. Graphics and accessibility options never c
 | Auto full screen | On / Off | Phones and tablets only: full screen when you press START (on by default) |
 | Sensitivity | 50% - 150% | How quickly the character follows the mouse or your finger (keyboard unchanged) |
 | Vibration | On / Off | Short buzzes on phones that support it (not shown on PC) |
+| Dash (experimental) | On / Off | Since v1.9.2: a quick sprint in Classic, Daily and Practice (off by default). See [[Game Mechanics|Game-Mechanics]] |
 
-None of these options changes the rules: the Daily Challenge stays the same for everyone.
+None of these options changes the rules, so the Daily Challenge stays the same for everyone. The only exception is the Dash: players who turn it on have an extra move.
 
 **Reduce motion (system setting):** if "Reduce motion" is on in your device or browser, the game also stops blinking warnings and timers, score texts do not float up, and the wave arrow stays still (since v1.8.3).
 

@@ -14,8 +14,8 @@ How the game works under the hood. Unless a section says otherwise, the rules ar
 | 1 | Gentle opening: extra time between objects, small bat hitbox, few bats |
 | 2 | First waves (Wall, Stairs, Arrow) and zig-zag bats; Night zone |
 | 3 | Fast bats; Storm zone |
-| 4 | Snake and Pincer waves |
-| 5 | Last stage with the long (1.8 s) wave warning |
+| 4 | Snake and Pincer waves; Fire zone |
+| 5 | Last stage with the long (1.8 s) wave warning; Ice zone |
 | 6 | Bats become more frequent and the hitbox starts to grow, step by step |
 | 7 | Stairs gets its narrow 1-lane path |
 | 8 | Checker wave (with slower rows at first) |
@@ -68,6 +68,16 @@ Added in v1.9.1. If a bat passes **completely** within **6 pixels** of your hitb
 - One per bat, and only once the bat is fully past you. A hit always wins, and it does not count while you are invulnerable (Time Attack, after a hit).
 - Why 6 pixels: at top speed your character moves about 4.2 pixels per game step, so a 6-pixel window can never be skipped. The result is the same on 30, 60 and 144 Hz screens.
 
+## Dash (experimental)
+Added in v1.9.2. Turn it on in Settings > Graphics & accessibility (it is off by default).
+- Classic, Daily and Practice only (not Time Attack or Zen).
+- Press **W**, **Up arrow** or **X** (or the round **DASH** button on touch screens) to sprint **110 pixels** in under a tenth of a second, in the direction you are moving. If you are standing still, it goes the way you last moved.
+- Then you wait **1.5 seconds**. The ring at the top left fills up and reads DASH when it is ready. The cooldown stops while the game is paused. Holding the key does not dash again.
+- **No invincibility:** the game checks for bats along the whole dash, so you can't jump through them. A shield still saves you as usual.
+- At the edge of the field the dash stops.
+- A bat that passes you during a dash never counts as a Perfect Dodge.
+- It is an experiment: the balance robot does not use it, and feedback from players will decide whether it stays.
+
 ## Fever
 Coins, golden coins and near-misses fill the Fever bar at the top of the screen. When it is full, Fever starts for 7 seconds: double points, a stronger magnet and more objects. Missing coins drains the bar a little.
 
@@ -78,15 +88,17 @@ They appear after your first 5 coins.
 - **Slow-mo:** everything falls more slowly for 5 seconds.
 
 ## Zones (biomes)
-The zone changes with each stage and cycles every three stages.
+The zone changes with each stage. Since v1.9.2 there are five zones in a loop: after stage 5 it starts again from the Cave.
 
 | Zone | Stages | Rule |
 | --- | --- | --- |
-| Cave | 1, 4, 7... | No special rule |
-| Night | 2, 5, 8... | You only see clearly around your character; objects glow in the dark |
-| Storm | 3, 6, 9... | Wind gusts push your character; arrows warn you a second before each gust |
+| Cave | 1, 6, 11... | No special rule |
+| Night | 2, 7, 12... | You only see clearly around your character; objects glow in the dark |
+| Storm | 3, 8, 13... | Wind gusts push your character; arrows warn you a second before each gust |
+| Fire | 4, 9, 14... | Scenery only: lava glow and rising embers |
+| Ice | 5, 10, 15... | Scenery only: snow and icicles |
 
-Biome effects can be turned off in [[Settings]] (always on in the Daily, always off in Zen).
+Biome effects can be turned off in [[Settings]] (always on in the Daily, always off in Zen). Until v1.9.1 there were only three zones (Cave, Night, Storm), repeating every three stages.
 
 ## Level, XP and missions
 - Every finished run gives XP: 1 per coin, +2 per golden coin, 5 per stage reached, 1 every 2 near-misses (Zen coins give half).

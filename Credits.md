@@ -2,6 +2,7 @@ Catch the Coin is made by **ChennyZEN**. The code was written with the help of C
 
 ## Graphics
 - **Kenney.nl** - Platformer Art Pixel pack (CC0 / public domain)
+- **Neon skin** (since v1.9.2): a recolour of the Kenney player sprite by ChennyZEN
 
 ## Music
 | Where | Track | Author | License |

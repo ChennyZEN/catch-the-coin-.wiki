@@ -16,7 +16,7 @@ Since v1.8.2 the first minutes are fairer: a gentler opening, longer wave warnin
 ## Daily Challenge
 - The objects, waves and power-ups come from a seed based on the date, so everyone plays the same run that day.
 - Biome effects (Night and Storm) are always on.
-- Graphics and accessibility options never change the run.
+- Graphics and accessibility options never change the run. The only exception is the experimental Dash (since v1.9.2): with it on you have an extra move, so keep that in mind when comparing scores.
 - Since v1.8.0 the run is also the same on every screen (30, 60 or 144 Hz).
 - It uses the same difficulty curve as Classic (v1.8.2 "Fair Play").
 - The same date can give a different run in different game versions: to compare scores fairly, play the same version.
