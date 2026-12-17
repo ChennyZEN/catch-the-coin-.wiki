@@ -1,5 +1,14 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v1.9.3 - Progression (17 December 2026)
+- New "Next goals" section in Progress: next skin (total coins), next title (level), achievements and Codex, each with a progress bar
+- The end-of-run summary shows your closest next goal, for example "Next: Skin Rainbow 2450/3000"
+- Level titles (cosmetic): Rookie 1, Collector 5, Coin hunter 10, Dodger 15, Acrobat 20, Legend 25, Champion 35, Coin master 50. They come from your level and are not saved, so they can never be given twice; "New title" appears in the run that crosses a threshold
+- New skin "Rainbow", unlocked at 3000 total coins: it changes colour every second of a run through the game's palette (red, orange, gold, green, cyan, violet, pink) and stops in pause
+- The Wardrobe achievement now also needs the Rainbow skin; if you already had it, you keep it
+- New SOCIAL page in Settings with a link to the author's Instagram (@fknclemmy), opened in a new tab
+- Practice still gives no XP, titles or skins. No changes to rules, scoring or difficulty: the balance robot gave identical results to v1.9.2 in all 883 runs. Nothing new is written to your save
+
 ## v1.9.2 - Experimental Dash (16 December 2026)
 - New option DASH (EXPERIMENTAL) in Settings > Graphics & accessibility, off by default
 - With the option on, in Classic, Daily and Practice: a 110-pixel sprint in the direction you are moving (or the last direction you moved), then a 1.5-second cooldown. Keys W, Up arrow or X; a round DASH button on touch screens. Holding the key does not dash again

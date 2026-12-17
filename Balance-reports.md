@@ -9,16 +9,18 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v1.9.2 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s |
-| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
-| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s |
-| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% |
-| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 |
-| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+## v1.9.3 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% |
+| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+
+v1.9.3 "Progression" adds titles, next goals, the Rainbow skin and a Social page, none of which change the game. The robot played the same 883 runs on v1.9.2 and on v1.9.3 and every number came out identical, with no blocks and no warnings.
 
 v1.9.2 "Experimental Dash" adds two scenery-only zones (Fire and Ice), so Night and Storm now come back every five stages instead of every three. The robot does not use the Dash (it is off by default). Beginners are unaffected (stages 1-3 did not change) and the average profile is almost the same, but long runs are easier: the report has one warning, the expert's median run went from 571 to 725 seconds (+27%). No blocks, no deaths without escape, and the Daily is still the same at 30, 60 and 144 Hz.
 

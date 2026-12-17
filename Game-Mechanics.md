@@ -104,7 +104,25 @@ Biome effects can be turned off in [[Settings]] (always on in the Daily, always 
 - Every finished run gives XP: 1 per coin, +2 per golden coin, 5 per stage reached, 1 every 2 near-misses (Zen coins give half).
 - Level 1 to 2 needs 50 XP; each next level needs 25 XP more. The maximum level is 50.
 - Every day you get 3 missions (easy, medium, hard) worth 30, 50 and 80 XP. Completing missions on consecutive days builds a streak.
-- The Progress screen shows your level, missions, history of the last 20 games and averages.
+- The Progress screen shows your level and title, your next goals, missions, history of the last 20 games and averages.
+
+## Titles and next goals
+Since v1.9.3 your level gives you a cosmetic title, shown next to it in Progress:
+
+| Level | Title |
+| --- | --- |
+| 1 | Rookie |
+| 5 | Collector |
+| 10 | Coin hunter |
+| 15 | Dodger |
+| 20 | Acrobat |
+| 25 | Legend |
+| 35 | Champion |
+| 50 | Coin master |
+
+Titles come from your level and are not saved, so they can never be given twice and they stay the same after an import. When a run takes you past a threshold, the summary says "New title".
+
+The **Next goals** section in Progress shows your next skin (total coins), your next title (level), your achievements and your Codex cards, each with a progress bar. At the end of a run you also see your closest next goal. Practice never counts.
 
 ## Achievements
 27 achievements, from your first coin to level 25 and the full Codex. You can see them in Stats.

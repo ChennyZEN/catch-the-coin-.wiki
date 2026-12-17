@@ -9,7 +9,7 @@ The goal is **version 2.0**, free on Steam and Google Play. Plans can change alo
 | ~~1.9.0 Neon restyle~~ | Done: one neon look for menus, field, pause, settings and game over |
 | ~~1.9.1 Training and Perfect Dodge~~ | Done: Practice mode to replay any wave, Perfect Dodge in every mode, a second gameplay track |
 | ~~1.9.2 Experimental Dash~~ | Done: optional dash (off by default) in Classic, Daily and Practice, Fire and Ice zones, Neon skin |
-| 1.9.3 Progression | See your next goal and reward, with cosmetic rewards |
+| ~~1.9.3 Progression~~ | Done: next goals in Progress, level titles, Rainbow skin, Social page |
 | 1.9.4 Modular code | Internal clean-up to make room for a new mode, with no changes you can feel |
 | **2.0** | Roguelite mode with power-up choices and a boss, and release on Steam and Google Play |
 

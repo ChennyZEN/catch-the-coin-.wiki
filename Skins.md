@@ -6,11 +6,14 @@ Skins change your character's look. They never change the rules.
 | Green | Catch 500 coins in total |
 | Pink | Catch 1000 coins in total |
 | Neon | Catch 2000 coins in total (since v1.9.2). In game it has a soft neon glow, turned off with Quality on Low or High contrast |
+| Rainbow | Catch 3000 coins in total (since v1.9.3). In game it changes colour every second of a run (red, orange, gold, green, cyan, violet, pink) and stops in pause, with a glow of the same colour |
 
 Coins from every mode count towards the total. Open **Customize** in the main menu to see your progress and choose a skin; a message appears in game when you unlock one.
 
 Unlocking every skin gives the **Wardrobe** achievement.
 
-Since v1.9.2 the Wardrobe achievement also needs the Neon skin. If you already had it, you keep it.
+Since v1.9.2 the Wardrobe achievement also needs the Neon skin, and since v1.9.3 the Rainbow skin. If you already had it, you keep it.
+
+The Progress screen shows how many coins you need for the next skin (see [[Game Mechanics|Game-Mechanics]]).
 
 More skins are planned (see [[Roadmap]]).

@@ -34,7 +34,7 @@ That is on purpose (since v1.8.3): while a wave or wind warning is on screen, ac
 
 ## Updates and versions
 **How do I know which version I have?**
-The version number is shown under the title in the main menu (for example v1.9.0).
+The version number is shown at the top left of the main menu (for example v1.9.3).
 
 **How do I update?**
 - Itch.io: reload the page.

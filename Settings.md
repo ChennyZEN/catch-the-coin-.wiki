@@ -25,3 +25,6 @@ None of these options changes the rules, so the Daily Challenge stays the same f
 
 ## Saves
 Export, import and reset your progress: see [[Saves]].
+
+## Social
+Since v1.9.3 the SOCIAL page (under Saves) has a link to the author's Instagram, [@fknclemmy](https://www.instagram.com/fknclemmy/). It opens in a new tab; in the Windows app it opens in your browser.
