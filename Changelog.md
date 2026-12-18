@@ -1,5 +1,13 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v1.9.4 - Modular code (18 December 2026)
+- The Dash is no longer experimental: it is on by default in Classic, Daily and Practice (not Time Attack and Zen). You can still turn it off in Settings > Graphics & accessibility, and the game remembers your choice
+- Dash cooldown 1.5 s -> 5 s, so it is a move to save the run, not something to spam. The sprint is unchanged: 110 pixels in 0.09 s, no invincibility
+- Players who had the old default (off) get the Dash on once; imported saves from v1.9.3 or older do the same
+- Smaller DASH button on touch screens: about 45 pixels instead of 59, closer to the edge, almost transparent and without glow (never smaller than 44 pixels; fully visible with high contrast)
+- Under the hood: the game code is split from one big file into 25 small files (`src/`), loaded in a fixed order. Every step was checked by replaying the same fixed-seed runs frame by frame (state, drawing and saves): identical to v1.9.3
+- The balance robot gave identical results to v1.9.3 in all 883 runs (it does not use the Dash). A separate robot study measured the Dash: with 5 s, beginners last about 34% longer and average players about 14% longer
+
 ## v1.9.3 - Progression (17 December 2026)
 - New "Next goals" section in Progress: next skin (total coins), next title (level), achievements and Codex, each with a progress bar
 - The end-of-run summary shows your closest next goal, for example "Next: Skin Rainbow 2450/3000"

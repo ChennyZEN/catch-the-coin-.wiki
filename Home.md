@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v1.9.3 "Progression"** (17 December 2026)
+**Current version: v1.9.4 "Modular code"** (18 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,11 +11,10 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v1.9.3
-- **Next goals** in Progress: your next skin, your next title, achievements and Codex, each with a progress bar; the end-of-run summary shows your closest goal
-- **Level titles:** cosmetic titles from Rookie (level 1) to Coin master (level 50)
-- **Rainbow skin:** unlocked at 3000 total coins, it changes colour every second
-- **Social page** in Settings with a link to the author's Instagram
+## What's new in v1.9.4
+- **The Dash is official:** on by default in Classic, Daily and Practice, ready again 5 seconds after use (see [[Game Mechanics|Game-Mechanics]])
+- **Smaller DASH button** on touch screens, so it covers less of the field
+- **Modular code:** the game code is split into small files, ready for the 2.0 Roguelite mode. The game plays exactly as before
 
 Full history in the [[Changelog]].
 

@@ -4,7 +4,7 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 | Action | Keyboard | Mouse / touch |
 | --- | --- | --- |
 | Move | Arrow keys or A / D | Move the mouse or drag your finger |
-| Dash (optional, since v1.9.2) | W, Up arrow or X | DASH button on touch screens |
+| Dash (since v1.9.2, on by default since v1.9.4) | W, Up arrow or X | DASH button on touch screens |
 | Start / restart | Space or Enter (if a button is selected, they press that button) | START button |
 | Pause | P or Esc | Pause button (top right) |
 | Automatic pause | Switch window (Alt+Tab) or tab | Click outside the game |

@@ -68,15 +68,15 @@ Added in v1.9.1. If a bat passes **completely** within **6 pixels** of your hitb
 - One per bat, and only once the bat is fully past you. A hit always wins, and it does not count while you are invulnerable (Time Attack, after a hit).
 - Why 6 pixels: at top speed your character moves about 4.2 pixels per game step, so a 6-pixel window can never be skipped. The result is the same on 30, 60 and 144 Hz screens.
 
-## Dash (experimental)
-Added in v1.9.2. Turn it on in Settings > Graphics & accessibility (it is off by default).
+## Dash
+Added in v1.9.2, official since v1.9.4: it is **on by default**. You can turn it off in Settings > Graphics & accessibility.
 - Classic, Daily and Practice only (not Time Attack or Zen).
 - Press **W**, **Up arrow** or **X** (or the round **DASH** button on touch screens) to sprint **110 pixels** in under a tenth of a second, in the direction you are moving. If you are standing still, it goes the way you last moved.
-- Then you wait **1.5 seconds**. The ring at the top left fills up and reads DASH when it is ready. The cooldown stops while the game is paused. Holding the key does not dash again.
+- Then you wait **5 seconds** (1.5 seconds before v1.9.4). The ring at the top left fills up and reads DASH when it is ready. The cooldown stops while the game is paused. Holding the key does not dash again.
 - **No invincibility:** the game checks for bats along the whole dash, so you can't jump through them. A shield still saves you as usual.
 - At the edge of the field the dash stops.
 - A bat that passes you during a dash never counts as a Perfect Dodge.
-- It is an experiment: the balance robot does not use it, and feedback from players will decide whether it stays.
+- The 5-second cooldown makes it an emergency move. In a robot study (v1.9.4) that dashes only when a bat is about to hit, beginners lasted about 34% longer and average players about 14% longer; with the old 1.5 seconds, dashing all the time made runs worse. The main balance robot does not use the Dash, so its numbers stay comparable between versions.
 
 ## Fever
 Coins, golden coins and near-misses fill the Fever bar at the top of the screen. When it is full, Fever starts for 7 seconds: double points, a stronger magnet and more objects. Missing coins drains the bar a little.

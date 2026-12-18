@@ -9,16 +9,26 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v1.9.3 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
-| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
-| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s |
-| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% |
-| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 |
-| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+## v1.9.4 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 | v1.9.4 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s | 143 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% | 32.5% |
+| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 | 28 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+
+v1.9.4 "Modular code" splits the game code into small files and makes the Dash official (on by default, 5-second cooldown). The robot does not use the Dash, and the same 883 runs gave identical numbers to v1.9.3, with no blocks and no warnings: the new code plays exactly like the old one. A separate study (`tools/balance/dash-study.js`, 40 runs per profile, a robot that dashes only when a bat is about to hit) measured the Dash itself:
+
+| Median Classic run | No Dash | Dash every 1.5 s (v1.9.3) | Dash every 5 s (v1.9.4) |
+| --- | --- | --- | --- |
+| Beginner | 61 s | 75 s | 82 s |
+| Average | 138 s | 103 s | 157 s |
+| Expert | 702 s | 157 s | 352 s |
+
+With 5 seconds the Dash helps beginners and average players without making the game trivial. The expert numbers show a limit of the study robot, which dashes even when walking away was better; a real player can choose not to.
 
 v1.9.3 "Progression" adds titles, next goals, the Rainbow skin and a Social page, none of which change the game. The robot played the same 883 runs on v1.9.2 and on v1.9.3 and every number came out identical, with no blocks and no warnings.
 
@@ -35,7 +45,7 @@ v1.8.2 "Fair Play" makes Classic and Daily fairer in the first stages. The repor
 
 ## Limits
 - The robot's skill levels are assumptions about human reflexes: comparisons between versions are more reliable than the absolute numbers.
-- It plays with mouse or touch, not with the keyboard, and it never uses the Dash.
+- It plays with mouse or touch, not with the keyboard, and it never uses the Dash (the Dash has its own study, see v1.9.4 above).
 - It cannot tell whether the game is fun or easy to understand: feedback from real players is always welcome.
 
 ## Run it yourself

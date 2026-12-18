@@ -13,8 +13,8 @@ It pauses when it loses focus: when you switch window or tab, or click outside t
 **Today's Daily is different from my friend's.**
 The Daily is the same for everyone on the same day **and the same version**. Since v1.8.2 changed the difficulty curve, a player on an older version gets a different run. Update the game (see below) to compare scores fairly.
 
-**What is the Dash and how do I turn it on?**
-It is an experimental quick sprint added in v1.9.2. Turn it on in Settings > Graphics & accessibility, then press W, Up arrow or X (or the DASH button on touch screens) in Classic, Daily or Practice. It does not make you invincible. See [[Game Mechanics|Game-Mechanics]].
+**What is the Dash and how do I use it?**
+A quick sprint, official and on by default since v1.9.4: press W, Up arrow or X (or the DASH button on touch screens) in Classic, Daily or Practice. It is ready again 5 seconds after use and it does not make you invincible. You can turn it off in Settings > Graphics & accessibility. See [[Game Mechanics|Game-Mechanics]].
 
 ## Saves
 **Is my progress shared between Itch.io, the web app and the Windows app?**
@@ -34,7 +34,7 @@ That is on purpose (since v1.8.3): while a wave or wind warning is on screen, ac
 
 ## Updates and versions
 **How do I know which version I have?**
-The version number is shown at the top left of the main menu (for example v1.9.3).
+The version number is shown at the top left of the main menu (for example v1.9.4).
 
 **How do I update?**
 - Itch.io: reload the page.
