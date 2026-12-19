@@ -9,7 +9,9 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 | Pause | P or Esc | Pause button (top right) |
 | Automatic pause | Switch window (Alt+Tab) or tab | Click outside the game |
 | Mute | M | Settings |
-| Choose a mode | 1-4 in the menu | Mode buttons |
+| Choose a mode | 1-5 in the menu | Mode buttons |
+| Expedition: pick a card | 1, 2 or 3 | Tap the card |
+| Boss tutorial | Left/right arrows to browse, Enter to fight, Esc to go back | NEXT / BACK / FIGHT buttons |
 | Practice: start again / exit | Enter or Space on the Practice screen; Esc then EXIT during a session | START / EXIT buttons |
 | Full screen | F | Full screen button (top right) |
 | Back | Esc | BACK button |
@@ -33,6 +35,7 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 - **Watch the ground:** when a bat is less than a second away, a glowing mark on the ground shows where it will land. The colour matches the bat.
 - **Near-misses pay:** passing close to a bat without touching it gives bonus points and fills the Fever bar. Within 6 pixels it becomes a **Perfect Dodge**.
 - **Stuck on a wave?** Replay it in Practice (main menu) with the same seed until you know it.
+- **Fighting the Bat King?** Coins hurt him, golden ones three times as much: save your energy for his safe windows, and leave the red column as soon as it appears. See [[Expedition]].
 - **Every death can be avoided:** the balance robot checks this before every release (see [[Balance reports]]).
 
 ## Full screen

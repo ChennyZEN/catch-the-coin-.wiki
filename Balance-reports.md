@@ -9,16 +9,27 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v1.9.4 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 | v1.9.4 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
-| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
-| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s | 143 s |
-| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% | 32.5% |
-| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 | 28 |
-| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+## v2.0.0 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 | v1.9.4 | v2.0.0 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s | 143 s | 143 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% | 32.5% | 32.5% |
+| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 | 28 | 28 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+
+v2.0.0 "Roguelite and boss" adds the Expedition and the Bat King without touching the other modes: the same 883 runs gave identical numbers to v1.9.4, with no blocks and no warnings. A second robot (`node tools/balance/expedition.js`) played 258 Expedition runs, with random card choices or always choosing pacts:
+
+| Expedition | Reach the King | Win | Median winning run |
+| --- | --- | --- | --- |
+| Beginner | 0% | 0% | - |
+| Average | 23% | 17% | 5 min 44 s |
+| Expert | 88% | 88% | 5 min 21 s |
+| Perfect | 100% | 100% | 5 min 22 s |
+
+The King fight lasts about 1.5 minutes (phase 2 about 30 seconds). Pacts are a real risk: the expert wins 96% of the runs without pacts and 71% when always choosing them. No death without escape, and the same Expedition plays identically at 30, 60 and 144 Hz. In boss Practice the expert and average robots win about 75% of the fights in both phases. A real player also spends some seconds on the two card choices, so a win should take about 5.5-6 minutes.
 
 v1.9.4 "Modular code" splits the game code into small files and makes the Dash official (on by default, 5-second cooldown). The robot does not use the Dash, and the same 883 runs gave identical numbers to v1.9.3, with no blocks and no warnings: the new code plays exactly like the old one. A separate study (`tools/balance/dash-study.js`, 40 runs per profile, a robot that dashes only when a bat is about to hit) measured the Dash itself:
 
@@ -45,8 +56,8 @@ v1.8.2 "Fair Play" makes Classic and Daily fairer in the first stages. The repor
 
 ## Limits
 - The robot's skill levels are assumptions about human reflexes: comparisons between versions are more reliable than the absolute numbers.
-- It plays with mouse or touch, not with the keyboard, and it never uses the Dash (the Dash has its own study, see v1.9.4 above).
+- It plays with mouse or touch, not with the keyboard, and it never uses the Dash (the Dash has its own study, see v1.9.4 above). The main report does not include the Expedition, which has its own robot (see v2.0.0 above).
 - It cannot tell whether the game is fun or easy to understand: feedback from real players is always welcome.
 
 ## Run it yourself
-In the project folder: `npm run balance` (about 10 minutes) or `npm run balance:quick` (about 2 minutes).
+In the project folder: `npm run balance` (about 10 minutes) or `npm run balance:quick` (about 2 minutes). For the Expedition: `node tools/balance/expedition.js` (about 6 minutes, `--quick` for about 1 minute).

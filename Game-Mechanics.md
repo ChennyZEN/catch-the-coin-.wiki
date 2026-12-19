@@ -124,5 +124,8 @@ Titles come from your level and are not saved, so they can never be given twice 
 
 The **Next goals** section in Progress shows your next skin (total coins), your next title (level), your achievements and your Codex cards, each with a progress bar. At the end of a run you also see your closest next goal. Practice never counts.
 
+## Expedition titles
+Since v2.0.0 the [[Expedition]] has its own cosmetic titles, shown in Progress: **Regicide** (defeat the Bat King), **Pactbound** (win with at least 2 pacts) and **Bane of the King** (5 wins). A win also gives +100 XP. Practice never counts.
+
 ## Achievements
-27 achievements, from your first coin to level 25 and the full Codex. You can see them in Stats.
+28 achievements, from your first coin to level 25, the full Codex and the Bat King (The King Has Fallen, since v2.0.0). You can see them in Stats.

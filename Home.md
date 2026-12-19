@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v1.9.4 "Modular code"** (18 December 2026)
+**Current version: v2.0.0 "Roguelite and boss"** (19 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,19 +11,22 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v1.9.4
-- **The Dash is official:** on by default in Classic, Daily and Practice, ready again 5 seconds after use (see [[Game Mechanics|Game-Mechanics]])
-- **Smaller DASH button** on touch screens, so it covers less of the field
-- **Modular code:** the game code is split into small files, ready for the 2.0 Roguelite mode. The game plays exactly as before
+## What's new in v2.0.0
+- **Expedition:** a new roguelite mode in three sectors, with cards to choose (gifts, a rare card and risk/reward pacts) and a boss at the end (see [[Expedition]])
+- **The Bat King:** the first boss, fought with coins in a gothic castle under constant lightning. Two phases, his own horror soundtrack, and below 25% he corrupts the screen, the coins and his own music
+- **Boss in Practice** with a 5-step tutorial
+- **Rewards:** the King skin, 3 Expedition titles, a new achievement and 4 Codex cards
+- **Boss effects** option to tone down flashes and glitches
 
 Full history in the [[Changelog]].
 
 ## Guide
 **Playing**
 - [[How to Play|How-to-Play]]: controls, objects, tips, full screen
-- [[Game Modes|Game-Modes]]: Classic, Daily, Time Attack, Zen, Practice
+- [[Game Modes|Game-Modes]]: Classic, Daily, Time Attack, Zen, Expedition, Practice
+- [[Expedition]]: cards, pacts and how to beat the Bat King
 - [[Game Mechanics|Game-Mechanics]]: stages, waves, combo, near-miss, Perfect Dodge, Dash, Fever, zones, XP, titles
-- [[Codex]]: the 23 cards you unlock while playing
+- [[Codex]]: the 27 cards you unlock while playing
 - [[Skins]]: how to unlock new looks
 
 **Your game**

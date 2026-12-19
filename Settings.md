@@ -17,7 +17,8 @@ All options are saved on this device. Graphics and accessibility options never c
 | Auto full screen | On / Off | Phones and tablets only: full screen when you press START (on by default) |
 | Sensitivity | 50% - 150% | How quickly the character follows the mouse or your finger (keyboard unchanged) |
 | Vibration | On / Off | Short buzzes on phones that support it (not shown on PC) |
-| Dash | On / Off | A quick sprint in Classic, Daily and Practice, ready every 5 seconds. Since v1.9.4 it is official and on by default. See [[Game Mechanics|Game-Mechanics]] |
+| Dash | On / Off | A quick sprint in Classic, Daily and Practice, ready every 5 seconds. Since v1.9.4 it is official and on by default. Never available in the Expedition. See [[Game Mechanics|Game-Mechanics]] |
+| Boss effects | Full / Reduced | Since v2.0.0. Reduced: no sky flashes, no screen tears and no strong glitches during the Bat King fight; the corruption becomes a light red veil and the music only dips softly. Reduce motion and Quality on Low do the same. See [[Expedition]] |
 
 None of these options changes the rules, so the Daily Challenge stays the same for everyone. The only exception is the Dash: players who turn it off have one move less.
 

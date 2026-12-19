@@ -3,6 +3,7 @@
 **Playing**
 - [How to Play](How-to-Play)
 - [Game Modes](Game-Modes)
+- [Expedition](Expedition)
 - [Game Mechanics](Game-Mechanics)
 - [Codex](Codex)
 - [Skins](Skins)

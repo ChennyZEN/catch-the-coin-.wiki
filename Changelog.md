@@ -1,5 +1,17 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v2.0.0 - Roguelite and boss (19 December 2026)
+- New mode **Expedition** (roguelite, key 5 in the menu): 3 sectors of 3 stages, 25 coins per stage with the Classic difficulty stage by stage, then the boss. A winning run lasts about 5-7 minutes. Own seed for every run, own record and statistics, no Dash (see [[Expedition]])
+- After sectors 1 and 2 you pick 1 card out of 3, kept for the whole run: 10 gifts, 1 rare card (Last Breath) and 5 pacts with a curse (Greed, Blood, Shadow, Haste, Storm). Fixed limits keep every combination fair
+- The first boss, **the Bat King**: coins are your weapon (1 point, golden coins 3), 120 points. Volley, swarm and dive attacks, each announced with name, icon and shape, and a safe window full of coins after every 2 attacks
+- Phase 2 below 25%: a 3-second pause, faster attacks, double dives, and the King corrupts the interface, the coins, the background and his own music, keeping the same melody
+- Boss arena: a gothic castle seen from outside, with rain, red fog and constant lightning. Two new horror tracks by ChennyZEN (made with Google Lyria 4), one per phase; phase 2 picks up at the same point of the song
+- Bat King in Practice (phase 1 or 2) with a 5-step tutorial; short hints the first time you meet him in the Expedition
+- Rewards: King skin (first win), 3 Expedition titles (Regicide, Pactbound, Bane of the King), achievement The King Has Fallen, 4 Codex cards (27 in total), +100 XP per win. The Wardrobe achievement now also needs the King skin; Explorer needs 14 Codex cards instead of 12. If you already had them, you keep them
+- Accessibility: new Boss effects option (Full / Reduced); Reduce motion and Quality on Low also tone down flashes, tears and glitches
+- Classic, Daily, Time Attack, Zen and Practice play exactly as in v1.9.4: the same fixed-seed runs replayed frame by frame are identical, and the balance robot gave identical results in all 883 runs. A new Expedition robot played 258 runs: no impossible deaths, and the same run at 30, 60 and 144 Hz
+- Your saves carry over and keep the new Expedition data even if you go back to v1.9.4 and return
+
 ## v1.9.4 - Modular code (18 December 2026)
 - The Dash is no longer experimental: it is on by default in Classic, Daily and Practice (not Time Attack and Zen). You can still turn it off in Settings > Graphics & accessibility, and the game remembers your choice
 - Dash cooldown 1.5 s -> 5 s, so it is a move to save the run, not something to spam. The sprint is unchanged: 110 pixels in 0.09 s, no invincibility

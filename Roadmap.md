@@ -1,4 +1,4 @@
-The goal is **version 2.0**, free on Steam and Google Play. Plans can change along the way; each version is released only when it is ready.
+**Version 2.0 is out.** The release on Steam and Google Play is postponed to a later date. New content will arrive little by little with the next roadmap. Plans can change along the way; each version is released only when it is ready.
 
 | Version | Focus |
 | --- | --- |
@@ -11,6 +11,7 @@ The goal is **version 2.0**, free on Steam and Google Play. Plans can change alo
 | ~~1.9.2 Experimental Dash~~ | Done: optional dash (off by default) in Classic, Daily and Practice, Fire and Ice zones, Neon skin |
 | ~~1.9.3 Progression~~ | Done: next goals in Progress, level titles, Rainbow skin, Social page |
 | ~~1.9.4 Modular code~~ | Done: code split into small files for the new mode, official Dash (5-second cooldown), smaller DASH button |
-| **2.0** | Roguelite mode with power-up choices and a boss, and release on Steam and Google Play |
+| ~~2.0 Roguelite and boss~~ | Done: Expedition mode with cards and pacts, the Bat King boss, King skin |
+| **Next** | A new roadmap: more content added step by step. Steam and Google Play later |
 
 Ideas and suggestions are welcome in [GitHub issues](https://github.com/ChennyZEN/catch-the-coin-/issues) or in the comments on Itch.io.

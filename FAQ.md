@@ -16,6 +16,15 @@ The Daily is the same for everyone on the same day **and the same version**. Sin
 **What is the Dash and how do I use it?**
 A quick sprint, official and on by default since v1.9.4: press W, Up arrow or X (or the DASH button on touch screens) in Classic, Daily or Practice. It is ready again 5 seconds after use and it does not make you invincible. You can turn it off in Settings > Graphics & accessibility. See [[Game Mechanics|Game-Mechanics]].
 
+**How do I beat the Bat King?**
+Catch coins: each one hurts him, golden coins three times as much. Get out of the red column when he dives, and catch everything during his safe windows. In phase 2 the screen glitches, but coins are still coins. You can practise both phases in Practice. See [[Expedition]].
+
+**The boss effects are too much for me.**
+Set Settings > Graphics & accessibility > Boss effects to REDUCED (Reduce motion and Quality on Low do the same). See [[Settings]].
+
+**Why can't I use the Dash in the Expedition?**
+It is a design choice: the Expedition is won with movement and card choices. The Dash works as usual in Classic, Daily and Practice (not in boss practice).
+
 ## Saves
 **Is my progress shared between Itch.io, the web app and the Windows app?**
 No, each version keeps its own copy. Use Export and Import in Settings > Saves to move it (see [[Saves]]).
@@ -34,7 +43,7 @@ That is on purpose (since v1.8.3): while a wave or wind warning is on screen, ac
 
 ## Updates and versions
 **How do I know which version I have?**
-The version number is shown at the top left of the main menu (for example v1.9.4).
+The version number is shown at the top left of the main menu (for example v2.0.0).
 
 **How do I update?**
 - Itch.io: reload the page.

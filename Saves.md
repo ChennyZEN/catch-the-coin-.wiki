@@ -36,3 +36,5 @@ If your progress can't be read, the game tries to load the previous copy it keep
 
 ## Updates
 Updating the game never deletes your progress. When the save format changes, the game makes an automatic backup first.
+
+Since v2.0.0 the save also keeps your Expedition record and statistics (runs, sectors, boss fights, wins, best winning time). If you go back to an older version and then return, they are still there; only a selected King skin goes back to Classic in the older version.
