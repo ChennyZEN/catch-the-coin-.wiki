@@ -3,7 +3,7 @@ All options are saved on this device. Graphics and accessibility options never c
 ## Main settings
 - **Sound** on/off (also M during a game), **music** and **SFX** volume
 - **Biome effects:** Night and Storm rules on or off (Fire and Ice are scenery only) (always on in the Daily, always off in Zen)
-- **Language:** English or Italian
+- **Language:** English, Italiano, Español, Deutsch or Français (Spanish, German and French since v2.0.1). The first time you open the game it uses your browser's language, or English if it is not one of the five. Game names like Time Attack, Perfect Dodge and Dash stay the same in every language
 - **Install app** (only on the web version, when the browser allows it; see [[Install as an App]])
 
 ## Graphics & Accessibility

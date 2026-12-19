@@ -1,5 +1,12 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v2.0.1 - Polishing the King (19 December 2026)
+- Three new languages: **Spanish, German and French**. The game starts in your browser's language (English if it is not one of the five) and you can change it in Settings, where the five languages now sit on one row
+- At the top of the boss fight the King's name is shorter, so it never overlaps your score in the longer languages. Save warnings are translated too
+- King skin: the black smoke aura around your character is gone, for a cleaner look. The red outline, crown, red eyes and cape stay; the Bat King keeps his own aura
+- Boss music credits: "The Hollow Protocol" (phase 1) and "The Hollow Protocol (Corrupted)" (phase 2)
+- No gameplay changes: the same fixed-seed runs are identical to v2.0.0 frame by frame, the balance robot gave identical results in all 883 runs and the Expedition robot in all 258 runs
+
 ## v2.0.0 - Roguelite and boss (19 December 2026)
 - New mode **Expedition** (roguelite, key 5 in the menu): 3 sectors of 3 stages, 25 coins per stage with the Classic difficulty stage by stage, then the boss. A winning run lasts about 5-7 minutes. Own seed for every run, own record and statistics, no Dash (see [[Expedition]])
 - After sectors 1 and 2 you pick 1 card out of 3, kept for the whole run: 10 gifts, 1 rare card (Last Breath) and 5 pacts with a curse (Greed, Blood, Shadow, Haste, Storm). Fixed limits keep every combination fair

@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v2.0.0 "Roguelite and boss"** (19 December 2026)
+**Current version: v2.0.1 "Polishing the King"** (19 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,12 +11,12 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v2.0.0
-- **Expedition:** a new roguelite mode in three sectors, with cards to choose (gifts, a rare card and risk/reward pacts) and a boss at the end (see [[Expedition]])
-- **The Bat King:** the first boss, fought with coins in a gothic castle under constant lightning. Two phases, his own horror soundtrack, and below 25% he corrupts the screen, the coins and his own music
-- **Boss in Practice** with a 5-step tutorial
-- **Rewards:** the King skin, 3 Expedition titles, a new achievement and 4 Codex cards
-- **Boss effects** option to tone down flashes and glitches
+## What's new in v2.0.1
+- **Three new languages:** Spanish, German and French, as well as English and Italian (see [[Settings]])
+- **Cleaner King skin:** no more black smoke aura around your character (see [[Skins]])
+- **Boss music credits:** "The Hollow Protocol" and "The Hollow Protocol (Corrupted)" (see [[Credits]])
+
+Version 2.0 brought the **Expedition**, a roguelite mode with cards and pacts, and the first boss, **the Bat King** (see [[Expedition]]).
 
 Full history in the [[Changelog]].
 
@@ -30,7 +30,7 @@ Full history in the [[Changelog]].
 - [[Skins]]: how to unlock new looks
 
 **Your game**
-- [[Settings]]: sound, language, graphics and accessibility, social
+- [[Settings]]: sound, language (5 languages), graphics and accessibility, social
 - [[Saves]]: export, import, backup
 - [[Install as an App]]: PC, Android, iPhone, Windows
 - [[FAQ]]: common questions and problems

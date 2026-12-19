@@ -9,16 +9,18 @@ Warnings (they do not block a release) point at things to tune later, for exampl
 
 The reports are in the [balance-reports](https://github.com/ChennyZEN/catch-the-coin-/tree/main/balance-reports) folder, and each GitHub release has its report attached.
 
-## v2.0.0 at a glance
-| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 | v1.9.4 | v2.0.0 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
-| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
-| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s | 143 s | 143 s |
-| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% | 32.5% | 32.5% |
-| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 | 28 | 28 |
-| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+## v2.0.1 at a glance
+| | v1.7.2 | v1.8.0 | v1.8.1 | v1.8.2 | v1.8.3 | v1.9.0 | v1.9.1 | v1.9.2 | v1.9.3 | v1.9.4 | v2.0.0 | v2.0.1 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Beginner: median run | 61 s | 57 s | 57 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s | 67 s |
+| Beginner: runs shorter than 30 s | - | 23.5% | 23.5% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% | 7.8% |
+| Average: median run | 137 s | 98 s | 98 s | 140 s | 140 s | 140 s | 140 s | 143 s | 143 s | 143 s | 143 s | 143 s |
+| Average: reaches stage 10 | - | 18% | 18% | 31% | 31% | 31% | 31% | 32.5% | 32.5% | 32.5% | 32.5% | 32.5% |
+| Expert: median stage | 27 | 27 | 27 | 25 | 25 | 25 | 25 | 28 | 28 | 28 | 28 | 28 |
+| Deaths with no possible escape | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Same Daily at 30/60/144 Hz | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+
+v2.0.1 "Polishing the King" adds three languages and removes the King skin's aura: the 883 runs gave identical numbers to v2.0.0 and the Expedition robot replayed all 258 runs identically (median winning run 5 min 23 s). Since v2.0.1 the Expedition robot is part of the checks before every release, with a warning if winning runs stop lasting 5-7 minutes.
 
 v2.0.0 "Roguelite and boss" adds the Expedition and the Bat King without touching the other modes: the same 883 runs gave identical numbers to v1.9.4, with no blocks and no warnings. A second robot (`node tools/balance/expedition.js`) played 258 Expedition runs, with random card choices or always choosing pacts:
 

@@ -1,5 +1,17 @@
-**Version 2.0 is out.** The release on Steam and Google Play is postponed to a later date. New content will arrive little by little with the next roadmap. Plans can change along the way; each version is released only when it is ready.
+The roadmap after 2.0 adds content step by step. The release on Steam and Google Play is postponed to a later date. Plans can change along the way; each version is released only when it is ready.
 
+## After 2.0
+| Version | Focus |
+| --- | --- |
+| ~~2.0.1 Polishing the King~~ | Done: Spanish, German and French, cleaner King skin, boss music credits |
+| 2.1.0 Expedition for everyone | An easier Expedition level for new players, Ascension levels for experts, resume a run after closing the game |
+| 2.2.0 New threats | A new enemy and a mini-boss in the Expedition, more cards |
+| 2.3.0 Daily Expedition and sharing | The same Expedition for everyone each day, run codes to challenge your friends, shareable results |
+| 2.4.0 Controllers and PC | Gamepad support, key remapping, window options in the Windows app |
+| 2.5.0 The second ruler | A second boss with his own arena and music |
+| Later | Steam and Google Play, when the date is set |
+
+## Road to 2.0 (done)
 | Version | Focus |
 | --- | --- |
 | ~~1.8.0 Foundations~~ | Done: full screen, fixed-step game logic, balance bot and tuning |
@@ -12,6 +24,5 @@
 | ~~1.9.3 Progression~~ | Done: next goals in Progress, level titles, Rainbow skin, Social page |
 | ~~1.9.4 Modular code~~ | Done: code split into small files for the new mode, official Dash (5-second cooldown), smaller DASH button |
 | ~~2.0 Roguelite and boss~~ | Done: Expedition mode with cards and pacts, the Bat King boss, King skin |
-| **Next** | A new roadmap: more content added step by step. Steam and Google Play later |
 
 Ideas and suggestions are welcome in [GitHub issues](https://github.com/ChennyZEN/catch-the-coin-/issues) or in the comments on Itch.io.

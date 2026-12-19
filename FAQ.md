@@ -25,6 +25,12 @@ Set Settings > Graphics & accessibility > Boss effects to REDUCED (Reduce motion
 **Why can't I use the Dash in the Expedition?**
 It is a design choice: the Expedition is won with movement and card choices. The Dash works as usual in Classic, Daily and Practice (not in boss practice).
 
+**How do I change the language?**
+Settings > Language: English, Italiano, Español, Deutsch or Français. Your choice is saved. The game starts in your browser's language the first time you open it.
+
+**A translation sounds wrong.**
+Spanish, German and French were added in v2.0.1. If a sentence sounds odd, tell me in a [GitHub issue](https://github.com/ChennyZEN/catch-the-coin-/issues) or in the comments on Itch.io, with the language and the screen.
+
 ## Saves
 **Is my progress shared between Itch.io, the web app and the Windows app?**
 No, each version keeps its own copy. Use Export and Import in Settings > Saves to move it (see [[Saves]]).
@@ -43,7 +49,7 @@ That is on purpose (since v1.8.3): while a wave or wind warning is on screen, ac
 
 ## Updates and versions
 **How do I know which version I have?**
-The version number is shown at the top left of the main menu (for example v2.0.0).
+The version number is shown at the top left of the main menu (for example v2.0.1).
 
 **How do I update?**
 - Itch.io: reload the page.

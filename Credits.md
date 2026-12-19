@@ -14,7 +14,11 @@ Catch the Coin is made by **ChennyZEN**. The code was written with the help of C
 | In game | "Enchanted Tiki 86" | cynicmusic.com | CC0 / public domain |
 | In game (since v1.9.1) | "Neon Overdrive" | ChennyZEN, made with Google Lyria 4 (AI-generated music) | Made for this game |
 | Bat King, phase 1 (since v2.0.0) | "The Hollow Protocol" | ChennyZEN, made with Google Lyria 4 (AI-generated music) | Made for this game |
-| Bat King, phase 2 (since v2.0.0) | "Hollow Protocol" | ChennyZEN, made with Google Lyria 4 (AI-generated music) | Made for this game |
+| Bat King, phase 2 (since v2.0.0) | "The Hollow Protocol (Corrupted)" (named "Hollow Protocol" until v2.0.1) | ChennyZEN, made with Google Lyria 4 (AI-generated music) | Made for this game |
+
+## Translations
+- **English and Italian:** ChennyZEN
+- **Spanish, German and French** (since v2.0.1): written with the help of Claude (AI). Corrections from native speakers are welcome in [GitHub issues](https://github.com/ChennyZEN/catch-the-coin-/issues)
 
 ## Font
 - **Exo 2** - The Exo 2 Project Authors ([github.com/googlefonts/Exo-2.0](https://github.com/googlefonts/Exo-2.0)), SIL Open Font License 1.1. The license text is in `Assets/exo2-OFL.txt`
