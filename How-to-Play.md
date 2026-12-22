@@ -10,6 +10,7 @@ Move your character left and right at the bottom of the screen. Catch the coins,
 | Automatic pause | Switch window (Alt+Tab) or tab | Click outside the game |
 | Mute | M | Settings |
 | Choose a mode | 1-5 in the menu | Mode buttons |
+| Expedition: level and start | Left/right arrows, Enter to resume or start, Esc to go back | - / + and RESUME RUN / NEW RUN buttons |
 | Expedition: pick a card | 1, 2 or 3 | Tap the card |
 | Boss tutorial | Left/right arrows to browse, Enter to fight, Esc to go back | NEXT / BACK / FIGHT buttons |
 | Practice: start again / exit | Enter or Space on the Practice screen; Esc then EXIT during a session | START / EXIT buttons |

@@ -1,4 +1,4 @@
-The **Expedition** is the roguelite mode added in v2.0.0: a run in three sectors, cards to choose along the way and a boss at the end, **the Bat King**. Choose EXPEDITION in the main menu (or press 5).
+The **Expedition** is the roguelite mode added in v2.0.0: a run in three sectors, cards to choose along the way and a boss at the end, **the Bat King**. Choose EXPEDITION in the main menu (or press 5) and press START: since v2.1.0 a screen lets you pick the level or resume a saved run.
 
 ## How a run works
 1. **Three sectors** of 3 stages each. Stages here are 25 coins long (20 in Classic), but the difficulty is the same as Classic stage by stage. The HUD shows "Sector 2 · 1/3".
@@ -8,7 +8,28 @@ The **Expedition** is the roguelite mode added in v2.0.0: a run in three sectors
 
 A winning run lasts about 5-7 minutes. Every Expedition has its own random seed, so no two runs are the same. The Expedition has its own record and statistics. **The Dash is never available here**, even if it is on in Settings.
 
-GIVE UP on the card screen (or EXIT from pause) ends the run without saving it.
+## Saved runs
+Since v2.1.0 the run saves itself every time you reach a card choice, right after you pick, and before the King. Close the game and press **RESUME RUN** later: same score, same cards, same objects.
+
+- If you leave in the middle of a sector (MENU from pause, or closing the game), you restart from the beginning of that sector. Before the end of sector 1 there is nothing to resume yet.
+- **SAVE AND QUIT** on the card screen keeps the run; **GIVE UP** ends it.
+- There is one saved run at a time. It disappears when the run ends, when you start a new one, and when you reset or import your progress. It is not part of the exported save.
+
+## Levels
+Pick the level before a new run.
+
+**Explorer**, for your first runs: 18 coins per stage, a gentler difficulty curve, a shield at every stage, and a King with 80 points who keeps his simpler attacks. It has its own best score and counts. The King skin, the Expedition titles and the King's achievement need a win at Standard or above.
+
+**Standard** is the Expedition as described on this page.
+
+**Ascension I-V**: beat the King at Standard to unlock Ascension I, then win each level to unlock the next. Every level keeps the curses of the previous ones, adds one and gives a title.
+| Level | New curse | Title |
+| --- | --- | --- |
+| I | Bats fall 15% faster | Challenger |
+| II | 25% more bats, so fewer coins | Defiant |
+| III | The King has 25% more health | Relentless |
+| IV | Half as many power-ups | Undaunted |
+| V | The King's warnings are 15% shorter | Crownbreaker |
 
 ## Cards
 Each card can appear several times up to its limit (shown as 1/2 on the card).
@@ -41,6 +62,8 @@ Each card can appear several times up to its limit (shown as 1/2 on the card).
 | Pact of Haste | You move 25% faster | Everything falls 15% more often |
 | Storm Pact | Twice the golden coins | Wind gusts in every sector |
 
+Since v2.1.0 speed cards also work once your speed has reached its normal maximum (before, they did nothing from about the 79th coin), the Pact of Greed keeps half points until they make a whole one, and the Spare Shield really protects you at the start of the King fight.
+
 Fixed limits keep any combination fair: speed at most ×1.6, golden coins at most 35%, Fever at most 11 s. Each win gives 300 bonus points, plus 100 for every pact you carried.
 
 ## The Bat King
@@ -63,7 +86,7 @@ Practice has a **Bat King** section: choose PHASE 1 or PHASE 2. A 5-step tutoria
 
 ## Rewards
 - **King skin**: defeat the Bat King once (see [[Skins]]).
-- **Expedition titles**: Regicide (defeat the King), Pactbound (win with at least 2 pacts), Bane of the King (5 wins). They appear in Progress.
+- **Expedition titles**: Regicide (defeat the King), Pactbound (win with at least 2 pacts), Bane of the King (5 wins), plus one for each Ascension level. They appear in Progress.
 - Achievement **The King Has Fallen**, 4 [[Codex]] cards and +100 XP for every win.
 
 ## Accessibility

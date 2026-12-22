@@ -35,7 +35,7 @@ Since v1.8.2 the first minutes are fairer: a gentler opening, longer wave warnin
 - Biome effects are always off.
 
 ## Expedition
-Added in v2.0.0. Three sectors of 3 stages (25 coins per stage, same difficulty as Classic stage by stage), a choice of 1 card out of 3 after sectors 1 and 2, then the boss, the Bat King. Own seed for every run, own record and statistics, no Dash. Full guide: [[Expedition]].
+Added in v2.0.0. Three sectors of 3 stages (25 coins per stage, same difficulty as Classic stage by stage), a choice of 1 card out of 3 after sectors 1 and 2, then the boss, the Bat King. Own seed for every run, own record and statistics, no Dash. Since v2.1.0 there are seven levels (Explorer, Standard and Ascension I-V) and you can resume a run after closing the game. Full guide: [[Expedition]].
 
 ## Practice
 Added in v1.9.1. Open it with the PRACTICE button in the main menu.

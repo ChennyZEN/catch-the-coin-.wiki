@@ -2,7 +2,7 @@
 
 A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and survive as the game speeds up.
 
-**Current version: v2.0.1 "Polishing the King"** (19 December 2026)
+**Current version: v2.1.0 "Expedition for everyone"** (22 December 2026)
 
 ## Play
 | Where | Link | Notes |
@@ -11,10 +11,11 @@ A one-life arcade game by ChennyZEN: catch the coins, dodge the bats, and surviv
 | Web app | https://chennyzen.github.io/catch-the-coin-/ | Installable, works offline (see [[Install as an App]]) |
 | Windows | [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases) | Portable `.exe`, no installation |
 
-## What's new in v2.0.1
-- **Three new languages:** Spanish, German and French, as well as English and Italian (see [[Settings]])
-- **Cleaner King skin:** no more black smoke aura around your character (see [[Skins]])
-- **Boss music credits:** "The Hollow Protocol" and "The Hollow Protocol (Corrupted)" (see [[Credits]])
+## What's new in v2.1.0
+- **Resume an Expedition:** the run saves itself between sectors, so you can close the game and continue later (see [[Expedition]])
+- **Explorer:** a gentler Expedition level for new players
+- **Ascension I-V:** five harder levels for those who have beaten the King, each with a title
+- **Fairer cards and hits, safer saves** (see [[Changelog]])
 
 Version 2.0 brought the **Expedition**, a roguelite mode with cards and pacts, and the first boss, **the Bat King** (see [[Expedition]]).
 

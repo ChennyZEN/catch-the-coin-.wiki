@@ -19,6 +19,15 @@ A quick sprint, official and on by default since v1.9.4: press W, Up arrow or X 
 **How do I beat the Bat King?**
 Catch coins: each one hurts him, golden coins three times as much. Get out of the red column when he dives, and catch everything during his safe windows. In phase 2 the screen glitches, but coins are still coins. You can practise both phases in Practice. See [[Expedition]].
 
+**The Expedition is too hard for me.**
+Choose **Explorer** before you start: shorter stages, a shield at every stage and a weaker King. See [[Expedition]].
+
+**Can I stop an Expedition and continue later?**
+Yes, since v2.1.0. The run saves itself between sectors: choose Expedition, press START, then RESUME RUN. If you left in the middle of a sector, you restart from its beginning.
+
+**How do I unlock Ascension?**
+Beat the Bat King at Standard level. Explorer wins do not count.
+
 **The boss effects are too much for me.**
 Set Settings > Graphics & accessibility > Boss effects to REDUCED (Reduce motion and Quality on Low do the same). See [[Settings]].
 
@@ -49,7 +58,7 @@ That is on purpose (since v1.8.3): while a wave or wind warning is on screen, ac
 
 ## Updates and versions
 **How do I know which version I have?**
-The version number is shown at the top left of the main menu (for example v2.0.1).
+The version number is shown at the top left of the main menu (for example v2.1.0).
 
 **How do I update?**
 - Itch.io: reload the page.

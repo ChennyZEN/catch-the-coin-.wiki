@@ -1,5 +1,16 @@
 Every released version, newest first. Each release on GitHub also has its own notes in [Releases](https://github.com/ChennyZEN/catch-the-coin-/releases).
 
+## v2.1.0 - Expedition for everyone (22 December 2026)
+- **Resume a run:** the Expedition saves itself at every card choice, right after it and before the King. START in Expedition now opens a screen with RESUME RUN, the level and NEW RUN; the card screen has SAVE AND QUIT (see [[Expedition]])
+- **Explorer:** a gentler level for new players, with shorter stages, a shield at every stage and a weaker King. It has its own best score and does not give the King's rewards
+- **Ascension I-V:** five harder levels, unlocked one at a time after beating the King. Each adds a curse to the previous ones and gives a title
+- Cards: Light Feet and the Pact of Haste now also work at top speed (before, they did nothing from about the 79th coin). The Pact of Haste brings objects exactly 15% more often, the Pact of Greed gives exactly +50% points, the coin trail of a wave falls together with its row, and the Spare Shield also works when the King fight begins
+- Hits: when several things touch you at the same instant, the result no longer depends on their order. A shield stops one hit, and a deadly hit beats a coin caught at the same instant, also the King's last one
+- A and D no longer stay pressed if you release Shift or use Caps Lock while moving
+- Saves: importing a save with a broken record is refused before anything is written; a broken record in your save is recovered on its own, without losing the others
+- Links such as `?ref=latest` no longer switch on the test mode by accident, and test sessions never touch your real progress
+- Classic, Daily, Time Attack, Zen and Practice play as in v2.0.1: the same fixed-seed runs are identical frame by frame. The balance robot (883 runs) and the Expedition robot (258 runs) found no blocks
+
 ## v2.0.1 - Polishing the King (19 December 2026)
 - Three new languages: **Spanish, German and French**. The game starts in your browser's language (English if it is not one of the five) and you can change it in Settings, where the five languages now sit on one row
 - At the top of the boss fight the King's name is shorter, so it never overlaps your score in the longer languages. Save warnings are translated too

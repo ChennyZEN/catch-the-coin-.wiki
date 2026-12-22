@@ -4,7 +4,7 @@ The roadmap after 2.0 adds content step by step. The release on Steam and Google
 | Version | Focus |
 | --- | --- |
 | ~~2.0.1 Polishing the King~~ | Done: Spanish, German and French, cleaner King skin, boss music credits |
-| 2.1.0 Expedition for everyone | An easier Expedition level for new players, Ascension levels for experts, resume a run after closing the game |
+| ~~2.1.0 Expedition for everyone~~ | Done: Explorer level for new players, Ascension I-V for experts, resume a run after closing the game, fairer cards and hits |
 | 2.2.0 New threats | A new enemy and a mini-boss in the Expedition, more cards |
 | 2.3.0 Daily Expedition and sharing | The same Expedition for everyone each day, run codes to challenge your friends, shareable results |
 | 2.4.0 Controllers and PC | Gamepad support, key remapping, window options in the Windows app |
